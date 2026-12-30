@@ -1,0 +1,21 @@
+{
+ "assets": {},
+ "db": {},
+ "dictation": {},
+ "mcp": {
+  "servers": [
+   {
+    "server": "Google Drive",
+    "tools": [
+     "download_file_content"
+    ]
+   }
+  ]
+ },
+ "sample": {},
+ "tts": {},
+ "ui": {
+  "claims": "all"
+ },
+ "user": {}
+}

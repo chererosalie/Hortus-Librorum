@@ -1,0 +1,11 @@
+Reading voices
+
+Vietnamese voice
+VieNeu-TTS v3 Nano weights and preset voices, and SEA-G2P pronunciations: (c) Pham Nguyen Ngoc Bao, Apache License 2.0, https://github.com/pnnbao97/VieNeu-TTS and https://github.com/pnnbao97/sea-g2p. Changes: weights stored as 8-bit integers and slightly rounded, other parts stored in half precision; pronunciations stored as word tables.
+https://www.apache.org/licenses/LICENSE-2.0
+
+English voices
+Kokoro-82M: (c) hexgrad, Apache License 2.0, ONNX conversion by onnx-community, https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX. Changes: part of the weights slightly rounded; one voice blended from two presets.
+Pronunciation lists from misaki (hexgrad), Apache License 2.0, trimmed and extended, https://github.com/hexgrad/misaki
+
+ONNX Runtime Web: (c) Microsoft Corporation, MIT License, https://github.com/microsoft/onnxruntime

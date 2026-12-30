@@ -1,0 +1,2962 @@
+{
+ "about": "Every asset the clean site loads. The file name is the asset id the site files name now; after upload_asset the new opaque_id takes its place (tools/remap.py). Group recordings is optional.",
+ "groups": {
+  "texts": {
+   "files": 8,
+   "bytes": 11127686
+  },
+  "rooms": {
+   "files": 20,
+   "bytes": 60756161
+  },
+  "table": {
+   "files": 6,
+   "bytes": 2259690
+  },
+  "openings": {
+   "files": 42,
+   "bytes": 22026080
+  },
+  "music": {
+   "files": 10,
+   "bytes": 46298067
+  },
+  "recordings": {
+   "files": 116,
+   "bytes": 373205313
+  }
+ },
+ "assets": [
+  {
+   "id": "1f62eb9bef4d32b3a0e198657da6ae17",
+   "file": "1f62eb9bef4d32b3a0e198657da6ae17.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1298759,
+   "sha256": "4bdd7170abd2c94c9c46be1ac7f090bb825ed40f41e9177010fb06e924f1bc04",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "2ca7bd33cb6d4178eb6af689ce226824",
+   "file": "2ca7bd33cb6d4178eb6af689ce226824.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 207962,
+   "sha256": "1cb4ae8297062963cc629e5870e763cc1b1ca339619a232f567c0de5b26ac978",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "34b568ea899b0a4f0321f86ce8784083",
+   "file": "34b568ea899b0a4f0321f86ce8784083.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1370187,
+   "sha256": "825d4a5797e688cb340007dcfad672f770a6137eb2dd08f09a36b9d8fd5b31b8",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "4e4695b6ea48c321f4117bbe4e419b9a",
+   "file": "4e4695b6ea48c321f4117bbe4e419b9a.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1748904,
+   "sha256": "ee676f25f053426a9e6989a6138f409a0907fec31edc9119f289a5423434df16",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "893be628438f78b191c82ccde3a8ed21",
+   "file": "893be628438f78b191c82ccde3a8ed21.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1474993,
+   "sha256": "41a8bb170487243dd60e89a2affe366a54984d18526db24963d156e6e4de9e58",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "bb0c8d37d1446c65bd95e6224096dd47",
+   "file": "bb0c8d37d1446c65bd95e6224096dd47.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1749046,
+   "sha256": "b30dafa024e4a08161992e4256405a06dc676833e863ed0df8269c573487021e",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "d5e28644b7a7d6cad6984fee00f3e371",
+   "file": "d5e28644b7a7d6cad6984fee00f3e371.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1749425,
+   "sha256": "45483bdee24051b4e3c4dd8a9358824df18eab24744b67a96c9460effd968e6f",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "e68279e774ba85fd49e7a717e6f58942",
+   "file": "e68279e774ba85fd49e7a717e6f58942.png",
+   "type": "image/png",
+   "group": "texts",
+   "optional": false,
+   "bytes": 1528410,
+   "sha256": "bf4eb65f6eaa08a49f98090d9a4fac79609506624862c7c628a51310d49da724",
+   "mentioned_in": [
+    "library.js"
+   ]
+  },
+  {
+   "id": "1a63896c5ac78609d9f53256c6921dd1",
+   "file": "1a63896c5ac78609d9f53256c6921dd1.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2377851,
+   "sha256": "39d2b2829aee61a382a24dbca060dec9622f6b2ac4ad1bc7264fca7ce50b6e37",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "26c8cf417238b0b22a78dffe2defef00",
+   "file": "26c8cf417238b0b22a78dffe2defef00.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2684200,
+   "sha256": "13e07ccd9a7c0ee875a35b901800a6580a1ba08e4e35974c8ab18ecac669fdb4",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "2f2c899c2308a811b5334f5bf9935184",
+   "file": "2f2c899c2308a811b5334f5bf9935184.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2633741,
+   "sha256": "3ef78cefca555a730d8682a60e0d7eba2ef37bccd0fdfbdf2279cdb37270640c",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "30054f7666c132e74b69171ffb669e19",
+   "file": "30054f7666c132e74b69171ffb669e19.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2248936,
+   "sha256": "b1c9b69b62535c07387ce11123a215c5ca5fcecb32dee810a7ba6efd221c5f6e",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "46b5b4945bf32dfb8ef6ee71a3f9fcf7",
+   "file": "46b5b4945bf32dfb8ef6ee71a3f9fcf7.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2270744,
+   "sha256": "5c8036c6523d186f903630e448426790471e3784f7b32a8db86649357262f3ce",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "604d7b6265f29dbeba32a73633c3767b",
+   "file": "604d7b6265f29dbeba32a73633c3767b.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3985051,
+   "sha256": "e5e22f6ef95af78c67454a44b6737622d8d14cd16a37e29840ea6438023cbb38",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "60ad513c6db2f01c84c4e05534adbc77",
+   "file": "60ad513c6db2f01c84c4e05534adbc77.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3575413,
+   "sha256": "f11257ebd1fc21c4d2d48f68726bf861a17afff46f69be9ba5aec31a8c970e31",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "654e7e2be46e68064a76c410ec7fa693",
+   "file": "654e7e2be46e68064a76c410ec7fa693.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2137187,
+   "sha256": "b9104aeca346f751742f8d309127a93ad1f2f21c54f69525683984232370954c",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "6c04109a27f9e0821a7aeac9a797aaaf",
+   "file": "6c04109a27f9e0821a7aeac9a797aaaf.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2363836,
+   "sha256": "dd4efea2fa71bd1a2a8da4e72dadb435bb1eb1ddca79c9325be5a2f5dee5a27f",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "6dfb001614f0b0d9a32e0d7d23b208d1",
+   "file": "6dfb001614f0b0d9a32e0d7d23b208d1.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 4611881,
+   "sha256": "d3277e5669968280246d2325d7355a1b1a0e5e8c8d4af1043d4b9aae47843919",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "79d9b8f52fd39d24be7af1f7a1b63362",
+   "file": "79d9b8f52fd39d24be7af1f7a1b63362.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2149655,
+   "sha256": "519f718cd43265206f51ddde620f0ff1dab69a7d9ade35f00790c29fd496614d",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "98c2847dc17f8d9611756486dda580bb",
+   "file": "98c2847dc17f8d9611756486dda580bb.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3407424,
+   "sha256": "ad3983fea484b0e93c6fed58222827d654e4154d2dbc81e9e9fd14919953553f",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "a621e4ef9bef487432d8c268366ca875",
+   "file": "a621e4ef9bef487432d8c268366ca875.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2869774,
+   "sha256": "e60647b3c4cac6b3cc347207482b8f18065993d5e9f59b15ecf4a902b1be23a4",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "ae47f2c5bdae4ca3999b3e67efc72c80",
+   "file": "ae47f2c5bdae4ca3999b3e67efc72c80.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3065957,
+   "sha256": "b7fc33890bceb07911884eb5094387670420c02c60f19a40c7bc813c42ac58ef",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "b2d52c6c229454e692b678cae170b459",
+   "file": "b2d52c6c229454e692b678cae170b459.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 4646780,
+   "sha256": "8f3fcd5d3b3d5e3e03f07909036446a56c1581dad8c5f76ffa857217baa3db70",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "b4a383ec4ace05acbf8a938965ecfe2e",
+   "file": "b4a383ec4ace05acbf8a938965ecfe2e.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3287231,
+   "sha256": "316df7f943f188f0739427addd6caa04d8bc7c39477d2c2fdb664fdc36aa1aa9",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "d52104cca8fcddc320d68bafe3720225",
+   "file": "d52104cca8fcddc320d68bafe3720225.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3962301,
+   "sha256": "d762898720254e1cf8ffc04318dc9f85fdf872b08d9b00c1d012b9580fb49bbe",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "eb95c1c966a29d6ce0db15223b60c2e9",
+   "file": "eb95c1c966a29d6ce0db15223b60c2e9.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2438078,
+   "sha256": "9caef0b05f0eac9595d6d630fb230f9550c2be6b7e2825654164715b945c61fe",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "f27bd31283589e81d286fe18acdd2afa",
+   "file": "f27bd31283589e81d286fe18acdd2afa.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 3371181,
+   "sha256": "0de8625bb4f2d75baf182057881fe607550298cb6917a9c5add5027c4e2bec0e",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "fe7a8b4c1df4aae0276d275ad3419771",
+   "file": "fe7a8b4c1df4aae0276d275ad3419771.png",
+   "type": "image/png",
+   "group": "rooms",
+   "optional": false,
+   "bytes": 2668940,
+   "sha256": "e897aa9bad04076979e5b75a24319fcd7abdbab8a2a5d4b9169fa22014bf43c5",
+   "mentioned_in": [
+    "place.js"
+   ]
+  },
+  {
+   "id": "00ed9c16fee9bb470e9f43f6d7cd90cb",
+   "file": "00ed9c16fee9bb470e9f43f6d7cd90cb.png",
+   "type": "image/png",
+   "group": "table",
+   "optional": false,
+   "bytes": 294899,
+   "sha256": "1b3d7b96f3952d99900c72ec256b1b2cba9d76b88a7b45aa33286e16f61e02c2",
+   "mentioned_in": [
+    "ban.js"
+   ]
+  },
+  {
+   "id": "52e4b0ebbf60dbe9eb1212e9fb40388b",
+   "file": "52e4b0ebbf60dbe9eb1212e9fb40388b.png",
+   "type": "image/png",
+   "group": "table",
+   "optional": false,
+   "bytes": 822111,
+   "sha256": "69d79939f2907584b84f03232c6d18bc4678c62f8031283d9b6a546d93a792a9",
+   "mentioned_in": [
+    "bloom.js"
+   ]
+  },
+  {
+   "id": "6971ca5fa598f33ef7b442f8606fd081",
+   "file": "6971ca5fa598f33ef7b442f8606fd081.woff2",
+   "type": "font/woff2",
+   "group": "table",
+   "optional": false,
+   "bytes": 32428,
+   "sha256": "9d99bd325d47118514096653c9e5043081a1a5458cd1587af4c9e16c791b48ef",
+   "mentioned_in": [
+    "style.css"
+   ]
+  },
+  {
+   "id": "92d4d0eca3ce17597168b53734016715",
+   "file": "92d4d0eca3ce17597168b53734016715.png",
+   "type": "image/png",
+   "group": "table",
+   "optional": false,
+   "bytes": 263190,
+   "sha256": "32cd5a875ab0529762642e1f5c53d2ba3e41bfc89f1f120949b76d20ed0e8059",
+   "mentioned_in": [
+    "ban.js"
+   ]
+  },
+  {
+   "id": "dfb2419fbc3da440896918949b421e15",
+   "file": "dfb2419fbc3da440896918949b421e15.png",
+   "type": "image/png",
+   "group": "table",
+   "optional": false,
+   "bytes": 512717,
+   "sha256": "82a09825e6081cddd1a02f9de4c497d04f540e4000607977395479924002058f",
+   "mentioned_in": [
+    "ban.js"
+   ]
+  },
+  {
+   "id": "f4c6b5db308de298e6e7518f45348a7c",
+   "file": "f4c6b5db308de298e6e7518f45348a7c.png",
+   "type": "image/png",
+   "group": "table",
+   "optional": false,
+   "bytes": 334345,
+   "sha256": "b1228a9b2ea29bcdc13d6fbf2597ff78129633e1592abf5589c42c6bd1e39a3b",
+   "mentioned_in": [
+    "ban.js"
+   ]
+  },
+  {
+   "id": "05c6501004ba2432183e64a14bef1f31",
+   "file": "05c6501004ba2432183e64a14bef1f31.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 615797,
+   "sha256": "5159878aea08d5ad38db0f962abee75d1d980319c2acb78a0174558acfbf760d",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "0cfca4cbefb038871dafd9e8816fb538",
+   "file": "0cfca4cbefb038871dafd9e8816fb538.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 626214,
+   "sha256": "e010825698015034af0f339c6d564290596d7a69f291b52b212457ea5b61741b",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "0d868e985aff1f38fa877c10631ebf7f",
+   "file": "0d868e985aff1f38fa877c10631ebf7f.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 468081,
+   "sha256": "eb116e55e47efb45b5194226f5069f6bc64973634d568f6d055072533557397f",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "1b1b8747f1e3ba296754f0dee7e720f6",
+   "file": "1b1b8747f1e3ba296754f0dee7e720f6.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 200355,
+   "sha256": "51b268046e230270a0f711ba1a2bb7dc866298f9bda5027b81b35d0694498e36",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "1bb90883caf9b4afa6ee4ca543fa43ad",
+   "file": "1bb90883caf9b4afa6ee4ca543fa43ad.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 631908,
+   "sha256": "b4c8fd6e5395d4d51d5d7ccc1d28886ae2ef592f0cd2a0a955c92f55a285a92e",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "36691ea0a437af576dc9001ac3c9c6fd",
+   "file": "36691ea0a437af576dc9001ac3c9c6fd.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 420669,
+   "sha256": "64064979820237028c97aa4a040fd3d2249593081daf52e056409136e038eaef",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "3f7b8c01be3b7d0e63f0222d87ac3681",
+   "file": "3f7b8c01be3b7d0e63f0222d87ac3681.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 366113,
+   "sha256": "6f8f4f6f0e704c353bb8aad870cded47a5892962833c52109e89c910d9fb2875",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "45dbbf3669d6ae6d7d112f75ecba2a3a",
+   "file": "45dbbf3669d6ae6d7d112f75ecba2a3a.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 594826,
+   "sha256": "97bfde621a50693ab24dfa109fec682a11cb13e8612a6ef2b08595f5508353c8",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "4a4c6ebcfb395885616d02b74a63d5b5",
+   "file": "4a4c6ebcfb395885616d02b74a63d5b5.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 226443,
+   "sha256": "09b728b48feb8847bf3f1b1a588b83417339e7019940dfb3a2393e76452d969c",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "6efbe0767af27e0b0856224d68ad7405",
+   "file": "6efbe0767af27e0b0856224d68ad7405.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 491445,
+   "sha256": "9c654f92cf32dd8b211246b138d4be937e9e76042c0a00530a859e45da13bab0",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "7756e6ecb3517d493aa300e579d0c115",
+   "file": "7756e6ecb3517d493aa300e579d0c115.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 514971,
+   "sha256": "12beecca660f25df6551b8346c520829cdb12610a2448899d34af7e3287eb59c",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "7a304277e11922b3175f90d93952a626",
+   "file": "7a304277e11922b3175f90d93952a626.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 464070,
+   "sha256": "a5a5c213acc715018afee8b5a299a7edff69d4c07f725463c81849a77a7736f0",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "7c6877085be37875d793869d317a0b18",
+   "file": "7c6877085be37875d793869d317a0b18.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 535499,
+   "sha256": "efea039c5fc3d07a95412cf3f17d5feab45a3aae6ff65e0458a206219963cd92",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "7cefcc51ce063931fabab81808ff2356",
+   "file": "7cefcc51ce063931fabab81808ff2356.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 726070,
+   "sha256": "2c7cb6d84b67075114f34c9533b843fe9eccdf67acd3e5be6c874c403273c05e",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "8375e9859004c931fee86f77d9025b04",
+   "file": "8375e9859004c931fee86f77d9025b04.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 689239,
+   "sha256": "37fd23e879eae44bfde5769b9b2c29c34e95b34de23a648c021c2769e1aac327",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "94e66a9a9b464f2ee9e7e108c4fd5747",
+   "file": "94e66a9a9b464f2ee9e7e108c4fd5747.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 455807,
+   "sha256": "09263e3df9aac51c5a9346ef230ec9a041dd1916b52df9ea22475947fb2a57aa",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "99242956530f8d6646091b63dd3d9294",
+   "file": "99242956530f8d6646091b63dd3d9294.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 559843,
+   "sha256": "7d3775973b02f49f681eee47b8a057b481b6820d2dc1b24b37e000d352d9a0dd",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "99ae2d187f0c8d75114a0fe1ecb5ac41",
+   "file": "99ae2d187f0c8d75114a0fe1ecb5ac41.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 588748,
+   "sha256": "b604ce7d15092829e6782bb0eeb73a5726d41363b283b689975b70f97139a9aa",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "9b360046b32359a06f099db8d093211c",
+   "file": "9b360046b32359a06f099db8d093211c.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 596192,
+   "sha256": "11966f4a7256861993b901b0f598206528237f8b6eabe262b68fb115d1076a6c",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "9f9afc5bf0c447552dff9d76de4d46b0",
+   "file": "9f9afc5bf0c447552dff9d76de4d46b0.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 677390,
+   "sha256": "5cbd8083e783389ee28e45c54ef021fb4755213c7121552e059d047fd56d12c3",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "a07f48fcdde17af918d25a0fe46ededd",
+   "file": "a07f48fcdde17af918d25a0fe46ededd.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 575401,
+   "sha256": "6670cc5870c9c056b68cae88381f3aad3eec1e55ac9747c5e99e689752d28dec",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "a274f38bc532839285871ac4efd19fc0",
+   "file": "a274f38bc532839285871ac4efd19fc0.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 393420,
+   "sha256": "8b5f59a28162e019a656ab38a5ed2ec64bc83d06eba2eac2a86688b92c3209e9",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "a2d2894cf2d1040792ef305e4502611c",
+   "file": "a2d2894cf2d1040792ef305e4502611c.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 577839,
+   "sha256": "c7cc60317c88c784700672e9f0698093c2c1a4e902f02bde6e8c132f46ee3fac",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "a38521a9869c1446b45a1bd123389486",
+   "file": "a38521a9869c1446b45a1bd123389486.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 618975,
+   "sha256": "662642bcd4aab98d7a81294c26e5a6cc4ce665d7582e65b6f9f052a20bbbccd5",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "a9417e466cee7641422ec7f4e0943310",
+   "file": "a9417e466cee7641422ec7f4e0943310.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 585542,
+   "sha256": "8601cce3114dc325200b9fffd86d863296e3ee91714e01d4a30c99a93e4b9717",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "aa840ec05678695d98b915ab757fb889",
+   "file": "aa840ec05678695d98b915ab757fb889.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 634584,
+   "sha256": "8de810e74fe9939b866a08966e665855219e5df5caf62a9b29448c795f7ec73f",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "b2fc6a29ae67de49d6b56d44cb65210d",
+   "file": "b2fc6a29ae67de49d6b56d44cb65210d.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 437573,
+   "sha256": "6e716763f76a94b0960fe456a085161b12a3aa03d2a28d48c6bae13971e602cc",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "b37aaad96b1052ee5d6b66e21e90a6be",
+   "file": "b37aaad96b1052ee5d6b66e21e90a6be.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 542634,
+   "sha256": "3a4b902a9ebc44db6a88c9888735c4b28a7f77f5d711e26ee494793e0709f208",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "b47474f841ca224b2a81a22864e243cc",
+   "file": "b47474f841ca224b2a81a22864e243cc.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 524051,
+   "sha256": "b45aec53808321b249beaec99e1072e7aec9e9dbf5c22420159ee8e273a1444c",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "b833e6b8e8588a0dd701ee4d515facc9",
+   "file": "b833e6b8e8588a0dd701ee4d515facc9.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 553890,
+   "sha256": "20edf456712bd1fc2f1b60150b09e3a56ef1d46e46495d304d56f37bc987c550",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "cb7f3283782549743d4039a9b2b8f84a",
+   "file": "cb7f3283782549743d4039a9b2b8f84a.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 254233,
+   "sha256": "a726fb61e907a73a8e51576064136b2d998203ff39ebd97d0d90125d4d566f7d",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "d1fbf011ce34edf42d3165a70d796fb8",
+   "file": "d1fbf011ce34edf42d3165a70d796fb8.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 468039,
+   "sha256": "d70234c287dee6d20d9e1e5c8b76207d23f9b126cd3593b10f33c06cf91a68ea",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "d281510c35aaeac6b51faf01a0c2f2e9",
+   "file": "d281510c35aaeac6b51faf01a0c2f2e9.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 600973,
+   "sha256": "b38b875c9e7002aadec895fcb106f8f0a5459a7bfa94a45a4951c6fabe4e06e0",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "d5ee30b735c19757100c13d3e03dd86f",
+   "file": "d5ee30b735c19757100c13d3e03dd86f.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 580720,
+   "sha256": "f60ab26529dbe67ae41a899c19962b07dca7ddd39ce42e7b672d1370ec32017b",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "d7528af2a861551c7abb19b4b7ba3c1b",
+   "file": "d7528af2a861551c7abb19b4b7ba3c1b.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 626356,
+   "sha256": "d698965a8b0df2795be4cfee1b5089aa48fe38ebcc857c4019c44b382fe8d186",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "e3b3163e11f9f9e3fcd50ed73e7a6013",
+   "file": "e3b3163e11f9f9e3fcd50ed73e7a6013.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 615533,
+   "sha256": "da9f6234ee006b06f6ffd0ceb56eae7eb859f0bedcceafc6a0c61761816356ae",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "e4865969b11494da6524fa102419a2fc",
+   "file": "e4865969b11494da6524fa102419a2fc.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 526896,
+   "sha256": "fb7abb6d24424130033a59526419a3cda43e6aa7a3d095047e08438555b60a8c",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "ee73310b19f12fd2d95dc26bd543e6a6",
+   "file": "ee73310b19f12fd2d95dc26bd543e6a6.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 610029,
+   "sha256": "bb79e46e1c0a910dbabfee00b38f6e8dac0964f74da4198d773d83e30ae65b4d",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "f2ea32b1dfabec12c0fa982943381221",
+   "file": "f2ea32b1dfabec12c0fa982943381221.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 421873,
+   "sha256": "fa44eaed08021d63cb26efc8dc46817a898e8b06f73fdd959d82aa51f4e876b1",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "f34dab207467a1f911ac9fb80aac426f",
+   "file": "f34dab207467a1f911ac9fb80aac426f.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 488399,
+   "sha256": "a897054c5a2eff059006142a739f92904d40e4d9be197ef2b658028ac740fd20",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "f50d109cd70c25e0b64ad3a02a24e37b",
+   "file": "f50d109cd70c25e0b64ad3a02a24e37b.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 380451,
+   "sha256": "bdc2dd644c451e0c5b2b3f866874e2c8eb56b46655f9137e02266ed9e0669443",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "f564ba43a0cc58d4a627a6c69148fb09",
+   "file": "f564ba43a0cc58d4a627a6c69148fb09.png",
+   "type": "image/png",
+   "group": "openings",
+   "optional": false,
+   "bytes": 558989,
+   "sha256": "af5e47a93c56e9d967a422fd3dc7d2c389185b1ec116cfd60ab9ff1dba116afe",
+   "mentioned_in": [
+    "openings.json"
+   ]
+  },
+  {
+   "id": "185abc9243f68c48322866b0a0643826",
+   "file": "185abc9243f68c48322866b0a0643826.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 4467755,
+   "sha256": "6d06635b6ac044adb66e0ffb3e5adc0824b8d3e9a3024eec99e672438ff2ca14",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "27b1c5aee7170caacae52eb409ebce6e",
+   "file": "27b1c5aee7170caacae52eb409ebce6e.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 4963083,
+   "sha256": "950d41f43b1dd9314bf10779800935ca66ca10761bc60ddbe831e44771435603",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "34f7e04f64f7abc1b660b38e7adc8802",
+   "file": "34f7e04f64f7abc1b660b38e7adc8802.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 5233781,
+   "sha256": "185fcb3da78dc128492d98f23db8c7046ff935735d2bd83596dd935d14fe3a27",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "3b189dc8e874adaefc0ec2481c912690",
+   "file": "3b189dc8e874adaefc0ec2481c912690.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 5977888,
+   "sha256": "404a3d5e7d16ec7e903d6ef42375af1e15c5e80dcd7f57a1977b15e3a83f0fc7",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "43c1276f6e8a056728cf4d8c0389e5c9",
+   "file": "43c1276f6e8a056728cf4d8c0389e5c9.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 4763674,
+   "sha256": "da0a09d6141316f963c8a3228625b46900f7c4937ddd3ba3487ce3c744ca3c6e",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "493f701a865afacec859ab851741f941",
+   "file": "493f701a865afacec859ab851741f941.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 3746430,
+   "sha256": "c71e44a580ad938b5818dab8ddae7c72bfd619bfb76daeda6a09b0e4dddc9cdd",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "4b842c0d070991c610e06bbeea4faf96",
+   "file": "4b842c0d070991c610e06bbeea4faf96.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 3482027,
+   "sha256": "1eae5f8d21fd099ed542a6810cc26a8af048ca6c7cea7f73fa3ff8a15987a727",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "54c90234418ebf4800a517e66e007598",
+   "file": "54c90234418ebf4800a517e66e007598.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 4068011,
+   "sha256": "062270c9f9a2c769d0d7424efc55ecbef49069f66e31f111f772a2eecbb516b6",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "88c6b9c1f55067f36757ee0b85ee4823",
+   "file": "88c6b9c1f55067f36757ee0b85ee4823.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 5722243,
+   "sha256": "a0f92019060cb9912411c6612a3fc73bee42a35003b2de059bf6b8321da404c0",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "935d8eb16e4cbf37b6bef4c231dfa3de",
+   "file": "935d8eb16e4cbf37b6bef4c231dfa3de.mp4",
+   "type": "video/mp4",
+   "group": "music",
+   "optional": false,
+   "bytes": 3873175,
+   "sha256": "63f0b73314a9cde6589d0a72aa6f65d57a3e9819dedbcf7bcdb78686c6db4199",
+   "mentioned_in": [
+    "music.js"
+   ]
+  },
+  {
+   "id": "0b5a716a399e30a282a637543e0caba1",
+   "file": "0b5a716a399e30a282a637543e0caba1.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 888459,
+   "sha256": "68883b160f082b1f5ca9820b74424f03f324d08b967ce2d759787b2a10d0e8d5",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "0cb40e03d62e73598434416575a7041c",
+   "file": "0cb40e03d62e73598434416575a7041c.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2314691,
+   "sha256": "0ede1f63d2998572d3f2cdb21aa3e8f804cbe13878b2a33a88accf6272511b0a",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "31381fc182a5935127df207a7ac99ddd",
+   "file": "31381fc182a5935127df207a7ac99ddd.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2200613,
+   "sha256": "be0355af144c6063cf9ee85350cc70ef5bc0d80087afeffc2a18b2f5b8c714ed",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "3a718bef436ab83ea5dce1bd4a88eaf5",
+   "file": "3a718bef436ab83ea5dce1bd4a88eaf5.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2344733,
+   "sha256": "a7911a692d5a2c935afd9e89a100acd690416e9f49708d407f91e9af0d7868f2",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "6462b40aa1a2734dd671592bfe44762a",
+   "file": "6462b40aa1a2734dd671592bfe44762a.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2524708,
+   "sha256": "610af4db54c1240dd526c2bb94a3ab41066863746a8c4ce8cbc7f023a367a1b8",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "66f8bf4cf207ef43faf155510e176e1c",
+   "file": "66f8bf4cf207ef43faf155510e176e1c.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2478551,
+   "sha256": "776cd1a912a3e269b9a436da2faec714211a1dee226a89802f32f8d63686ae00",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "71ab5dc57032b48a8012934cbfd33d3d",
+   "file": "71ab5dc57032b48a8012934cbfd33d3d.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2428858,
+   "sha256": "e1a4ef096323173deea55a308053b81ffe2893f7b0c0cc8e6e5dd0b190f461c2",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "87fcc6e5f482fdb9d216d476476263fa",
+   "file": "87fcc6e5f482fdb9d216d476476263fa.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2175022,
+   "sha256": "666701fdc59196b548c7ba05670e910aeb9e980f2c37ee1503327ccf4b1c49dd",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "ca115c569b5e2f66ce161b64e7b68aaa",
+   "file": "ca115c569b5e2f66ce161b64e7b68aaa.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2166007,
+   "sha256": "df0cd47d7475d12c4985dfc296ec73878acf034b89b2ff25aebee9f14b41e692",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "e8592c4026a3e4b3aab811d146f2fb11",
+   "file": "e8592c4026a3e4b3aab811d146f2fb11.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2248438,
+   "sha256": "38ed8061eca61fc5184c059ab66064bf0613216553a626e77fbc713d96862130",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "eb68a296e618bd8c56c69cfdf949645f",
+   "file": "eb68a296e618bd8c56c69cfdf949645f.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2247105,
+   "sha256": "f9dbdf74a156bb546cae368564c18a13a37a936cd058e8fdaf8d260459024f86",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.en"
+  },
+  {
+   "id": "0c58c0a9c222b9dcde8d8cbc8ce81a72",
+   "file": "0c58c0a9c222b9dcde8d8cbc8ce81a72.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2271700,
+   "sha256": "da086d96c784d54f98d83a29eddbbce521efd826370480574ad9705d4b7b9e9e",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "2afa73160776868005c054dda51628d8",
+   "file": "2afa73160776868005c054dda51628d8.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2171056,
+   "sha256": "a948017bda21940e912973dbf0a2ac209e33ac9676e8dcbce565af5462de0406",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "364322c17353023f4e3bed24f9303ce9",
+   "file": "364322c17353023f4e3bed24f9303ce9.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 477822,
+   "sha256": "a5010710a4e585605abce0d84a459b961c9b2c4015f6385b85455d8b512fd704",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "6c33e92e57fe49a6ea8dd410bc2f12f2",
+   "file": "6c33e92e57fe49a6ea8dd410bc2f12f2.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2279405,
+   "sha256": "d62918f3991e352767f186bf0dcc1fdfb4ef94f7d6980ab8b06fb2e9faba1c6b",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "939e4f92a9da1be7c0320b59295d239e",
+   "file": "939e4f92a9da1be7c0320b59295d239e.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2429422,
+   "sha256": "250dd2569903e88d059fc46609897443168446a7436497ae6d9527f314b32601",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "97730188f96e5312040c2bfb093662c4",
+   "file": "97730188f96e5312040c2bfb093662c4.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2269310,
+   "sha256": "a50a076dcd5e782f996ef1b902f1f5069ac12864a38b12e2b0cc377f0333e7c9",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "ec36bbb5e33863d3e12837d6bf1f09d1",
+   "file": "ec36bbb5e33863d3e12837d6bf1f09d1.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2289833,
+   "sha256": "2dcd9025786551425be5f64390cec204c9c922870230df470fa83cfc0a2ef15f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "1.vi"
+  },
+  {
+   "id": "0cd33225f26e3475d0095380d446e2be",
+   "file": "0cd33225f26e3475d0095380d446e2be.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4589005,
+   "sha256": "9e78142d58345b41be2cca3ba594b0218fd205327d0da0c2b308455ee14107f8",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2.en"
+  },
+  {
+   "id": "6c6e69fd5593d4e12d0f2c4deca01586",
+   "file": "6c6e69fd5593d4e12d0f2c4deca01586.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4304687,
+   "sha256": "8394b72b7d728dbcb64cb5f0bd044e63c7cebc6025605858b2b023e6817991b0",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2.en"
+  },
+  {
+   "id": "e8c1e6e62c878deedef92e20aad24c8c",
+   "file": "e8c1e6e62c878deedef92e20aad24c8c.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4406195,
+   "sha256": "ea23b6edbc2aa1340affeb41fcdecd50b12fd7ca1d1832208d9ea8dc9eb23a1f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2.en"
+  },
+  {
+   "id": "4582a75514ff143c4d36b4e298e8eb46",
+   "file": "4582a75514ff143c4d36b4e298e8eb46.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2186644,
+   "sha256": "c1739963ec9fe9f7231ce57ae91d6e4d6421c234e44af62c186e4440b15e7e8f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "5024db438ad2d9a12d86863f3e0eb284",
+   "file": "5024db438ad2d9a12d86863f3e0eb284.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2922164,
+   "sha256": "c0c36f64cf855fe4edc0a37c67ad2787f76a859f37b6216ed1906c0a5633b8dd",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "64dcba9da2d2902ee4bc19ebf5343d2b",
+   "file": "64dcba9da2d2902ee4bc19ebf5343d2b.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3188401,
+   "sha256": "dd4fb60efe4e579191336892c6b1d173345c4d7c3c524cc5a498499b9cf9624d",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "af56ba87d027f4cb3a5aea4ce28d7097",
+   "file": "af56ba87d027f4cb3a5aea4ce28d7097.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2165795,
+   "sha256": "08b33efdb30455fcae429a8cc7b93e6d66d6539e8d5420b083cf893bd44cd88f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "c31cb097153bbea8c1f3731b9e57ce7c",
+   "file": "c31cb097153bbea8c1f3731b9e57ce7c.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4090626,
+   "sha256": "758cd14d908c258e825e4f968c116e0c9ec5d517b8c5e3c50e8e900dd39cbe02",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "c7945f1c570d1f955f757ef496520825",
+   "file": "c7945f1c570d1f955f757ef496520825.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3455903,
+   "sha256": "caa1cd73ed81a07e43b43e88ca68addbba2db943b290fa3b9d27b1c23fa9c757",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "f271abd3321ebf8e93f48d86b196af17",
+   "file": "f271abd3321ebf8e93f48d86b196af17.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3572885,
+   "sha256": "3429656a48d4da97d6aea056caf68fb0f99ad96f68d38dabfc48999501a3adba",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2025.vi"
+  },
+  {
+   "id": "41ee027a153d95226cc7ba2adafcd6be",
+   "file": "41ee027a153d95226cc7ba2adafcd6be.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3659283,
+   "sha256": "f9ef248b10196bf02af5527839044820bb98bddbf2bee80ac31ceeb252517541",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "584aa45af4d5ae4c23b8e4c7acfc0806",
+   "file": "584aa45af4d5ae4c23b8e4c7acfc0806.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2480468,
+   "sha256": "deecfb1f3ba07ceb8c3c6416fb981c1eb61f4a1ae8f8b7e9897a0d213be2919e",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "a525b7e3779e1008ca3f82970607e6ad",
+   "file": "a525b7e3779e1008ca3f82970607e6ad.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2328629,
+   "sha256": "e74f8aba956af60e5eea5a89b219773d3c48d0d40a561636ee04bb6caeb4a592",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "aff4aa7e558b13ff94c61510beea30f9",
+   "file": "aff4aa7e558b13ff94c61510beea30f9.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 5463519,
+   "sha256": "36bf1352bc167650d642f73af0a2d5d696d2e74cb5ef7abbc1cbff7b00c04043",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "dc4d24a0bfcb5cf97daae0c97e7286b1",
+   "file": "dc4d24a0bfcb5cf97daae0c97e7286b1.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 7423694,
+   "sha256": "a4c2988fa3e202f50c0662431823b453e48d446b91d867b5d884ea622eefd80b",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "e01e856b54e258e5973176517f508000",
+   "file": "e01e856b54e258e5973176517f508000.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2201555,
+   "sha256": "ddbddf9ab6f7260be5bf9bb6e41b8e835e8fc2fd1dc7c4aa062da151a68e3f66",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "f90489a8142e339d2e612cdca38346ca",
+   "file": "f90489a8142e339d2e612cdca38346ca.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4824255,
+   "sha256": "7c865676f518ac761c32628937a7944732dbdf240a4381dbe5fefef5928be1cb",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2026.vi"
+  },
+  {
+   "id": "2b7565a3f5c766b8eae558e6ce4ad383",
+   "file": "2b7565a3f5c766b8eae558e6ce4ad383.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2245383,
+   "sha256": "fe19d132ec95c1531b9afac1ce17be201ea4e86f6a23d359937f9cf97c1614eb",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "37874b662bc574c5ddc2843f5fbb7326",
+   "file": "37874b662bc574c5ddc2843f5fbb7326.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2524518,
+   "sha256": "fe0ae6e7e589630d7911cdee2377afe2d31d682cd11f801faa912856afe3cc13",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "70e22cee72d492770ed5da3730802e4a",
+   "file": "70e22cee72d492770ed5da3730802e4a.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 592215,
+   "sha256": "c4da000e078a589c1106a67dcf2c008a36baf7449704aabe6be9099c7d1da3e2",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "772bbcb14fd0d68c40e473a32db3442f",
+   "file": "772bbcb14fd0d68c40e473a32db3442f.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2405821,
+   "sha256": "8abb612296a1c07b1dda1405dd8d8ad7dfee5061a3558250ca1541cd4ac29b7c",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "803985281be24aa4a061720a7add9add",
+   "file": "803985281be24aa4a061720a7add9add.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2691377,
+   "sha256": "0de180e669bdcebce8b926d062c1e76c47b1b168a8d5c965b2de40490bb88067",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "aa2259101a778e640e30ccfe15d22ed6",
+   "file": "aa2259101a778e640e30ccfe15d22ed6.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2404797,
+   "sha256": "0cdf6c912d137021e8fd19e10c2f498a4699da1aaafce85fa621ec7eb253a003",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "eb926442c56a45602545603d81cea5c6",
+   "file": "eb926442c56a45602545603d81cea5c6.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2191832,
+   "sha256": "dd82b37383188ec64f7436ce533b9a3fa6c455dd70fc2315b71cce135b2431a4",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "ed274bcb59454d20aa5f6fa7b4f8110d",
+   "file": "ed274bcb59454d20aa5f6fa7b4f8110d.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2178868,
+   "sha256": "88892b7567c47cab8472b4fa27a05daabec51d8dc78040d92fa33f6176ea5672",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2067.vi"
+  },
+  {
+   "id": "01bfdf68cc0f998f3f0bcf2b58d72d52",
+   "file": "01bfdf68cc0f998f3f0bcf2b58d72d52.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3491877,
+   "sha256": "fa6ad1fd979d704b862e67ee927891729f33fc923eee5daecf86618fde597689",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "05a6c4b90104691355ac5107dc504bcc",
+   "file": "05a6c4b90104691355ac5107dc504bcc.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3462255,
+   "sha256": "59aa1a84094a1e979219d1681b67b9705e7bc248984f2a9a406a4ba6d843e5c4",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "08ade7dbb08e0e408fa111d322130aa3",
+   "file": "08ade7dbb08e0e408fa111d322130aa3.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3431106,
+   "sha256": "8ee3a33e2da44f26481b0759a6ddd7cc994a18f68a5c3fa1d68a275205ef8c68",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "0e5947f01ea6f4a7fd27cfcb35587249",
+   "file": "0e5947f01ea6f4a7fd27cfcb35587249.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3275237,
+   "sha256": "05cf304698d5ba567fa5d3094b964d813c765366b9a21e193ff8809ad9f1204e",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "3f28b1f75b9204c333a11e5e40b8911b",
+   "file": "3f28b1f75b9204c333a11e5e40b8911b.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3435501,
+   "sha256": "d60ddea9cbc2f1f946071b8cc25831285399bbb235df9a7e12c43638f4caaea7",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "73fb4a805bec061e7273ede8c1558a11",
+   "file": "73fb4a805bec061e7273ede8c1558a11.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2439610,
+   "sha256": "b16d6884d8268732fb6c85651375c0f6f8314e7e5e7e51cc7095c2fd62046f25",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "7b7d08f9e8388b16c5c787c3b3e9947b",
+   "file": "7b7d08f9e8388b16c5c787c3b3e9947b.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3409832,
+   "sha256": "d9964058ee079ca94e4a8ed6d7b17b9027f8c4d8ec7dbd66848bfc95ccf28663",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "91481e7b44cc68f02c91dde2328029fd",
+   "file": "91481e7b44cc68f02c91dde2328029fd.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3431523,
+   "sha256": "a5d9d5f72f67c717b12804f248e518b26453d005d1fae085e077e844c21af91b",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "98ce64f67a02a11950273dd52c0b4c8e",
+   "file": "98ce64f67a02a11950273dd52c0b4c8e.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3464800,
+   "sha256": "be4d7d459878d27dcd0fca048f4f027fb8def332d3ab34012c35410d04aeed82",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "a45e09ef97fe155324742db9ddf10337",
+   "file": "a45e09ef97fe155324742db9ddf10337.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3462416,
+   "sha256": "dde0b4015a4b528776f40884e9c9790512420bf793da9aa218f0988f884df520",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "bc37fe33cfd1e9a1821a1832a04cf099",
+   "file": "bc37fe33cfd1e9a1821a1832a04cf099.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3463969,
+   "sha256": "a37670dac7dc3f9f5896d755aebd224ac3702593f295ecfa003997391ef5c5fe",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "d437d585ca2cedc371b33c59d29ce5a2",
+   "file": "d437d585ca2cedc371b33c59d29ce5a2.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3452374,
+   "sha256": "ed299047ed2d92d661214047941e5af70ca2cef506a7c8cf67a728f08128d477",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "eb3d56a86c2a4633e2ea97c0f23a05c1",
+   "file": "eb3d56a86c2a4633e2ea97c0f23a05c1.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3409599,
+   "sha256": "8a9da498f7317c65d9f099437ae907c75d3ec792ee07cfde11f8dbfe2a65bae6",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2092.vi"
+  },
+  {
+   "id": "2e4b1d74b19ce5027e73c8bfa63e465a",
+   "file": "2e4b1d74b19ce5027e73c8bfa63e465a.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4264726,
+   "sha256": "4fb7c5b0a892b6d64ac5b86853c5c10e1b76f3db00ebcd57e93285be1dc21079",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "460c596bb518cb65be9dbc686e725898",
+   "file": "460c596bb518cb65be9dbc686e725898.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3973316,
+   "sha256": "4ce8f62a6de24df738243de991cfe06d607cfe97a899b3616f61ea68c0a0b65b",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "4e0f1a24b1771eb7237cfa64e70de5fa",
+   "file": "4e0f1a24b1771eb7237cfa64e70de5fa.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2726216,
+   "sha256": "4b053c78d6ff799e749d6278f53055241c8bbc782eec762d56a8a48fec61609f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "67d8f18a0c379a72c6f656a72bbb4fd6",
+   "file": "67d8f18a0c379a72c6f656a72bbb4fd6.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3977725,
+   "sha256": "d46a52c612b42777b346d2b12267195dd140e1d9d62daa7c469f125922f0dbf1",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "7c00e7367b7ea4f7678a8b9099aa4ae9",
+   "file": "7c00e7367b7ea4f7678a8b9099aa4ae9.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3145809,
+   "sha256": "71d9673b07bad9a5bb0d9dc65db8dbaaa43d0226b872c9d7a7f4d5f2011f182f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "8a2c60f7cfdc9f89ee29439bb235e6d1",
+   "file": "8a2c60f7cfdc9f89ee29439bb235e6d1.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2803147,
+   "sha256": "a62e3fbd23c1a7022cfb5946970db9ebb83e1ad4fa5b7906a7d8c75d077feee5",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "a627b64c50b556206933921294ee0775",
+   "file": "a627b64c50b556206933921294ee0775.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2379177,
+   "sha256": "87d2476c62a3390a589d70c6725d1407904703bec06e3e059591d19102be8e61",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "ddf72efeee488e77fe8b02f13c4882ec",
+   "file": "ddf72efeee488e77fe8b02f13c4882ec.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3755005,
+   "sha256": "07a512393988cce96376a92defe56d41a6eb7a64b347b935cc21a031862e4af5",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "f4be8b0bc3acc5c909704873085da159",
+   "file": "f4be8b0bc3acc5c909704873085da159.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3481615,
+   "sha256": "a244c8269afa65839727de84145eba322a50ba8a6008552abc89ec4a5df18636",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "f88d47b24d820072a4ed34ad5a3fff6f",
+   "file": "f88d47b24d820072a4ed34ad5a3fff6f.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3176580,
+   "sha256": "0fe133eb03904cc166fed0fed3710ddbe0a0c9eff81c5c255e11927b17dfa26b",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2094.vi"
+  },
+  {
+   "id": "1f89fcbe14472c54a202c7e5f3d1aa74",
+   "file": "1f89fcbe14472c54a202c7e5f3d1aa74.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4828686,
+   "sha256": "bc441a1c0649907489848d449346d777adbfe06cd9f654742dc78c2234ba8d90",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2222.en"
+  },
+  {
+   "id": "8fdeee97e0fdaa46e56fdd52b6f91add",
+   "file": "8fdeee97e0fdaa46e56fdd52b6f91add.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2329646,
+   "sha256": "5a3aea9f506c0cb7c2b80dc5379607f3299ac8599d4a7e1c14e6e79bcdc6faa7",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2222.en"
+  },
+  {
+   "id": "c9c5d31028cb3cf81f4e89833b0a9040",
+   "file": "c9c5d31028cb3cf81f4e89833b0a9040.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4669773,
+   "sha256": "7ae59442d6dbdaf415a7140d309facfee2f6353f5aaf1757ac4e992a9071b08c",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2222.en"
+  },
+  {
+   "id": "6a8fece2226ff9028611647e3e21dbd8",
+   "file": "6a8fece2226ff9028611647e3e21dbd8.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 6202691,
+   "sha256": "ead57876edde38a76c229270e2dd870e6dd1d6b53ac925945a3d13de2bcff48f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2263.en"
+  },
+  {
+   "id": "d8141d92d20fa7661349f76ebf7665e7",
+   "file": "d8141d92d20fa7661349f76ebf7665e7.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4937185,
+   "sha256": "688020f65524e2c91383c4286351e745d07dc1a2676323411625c9cff9044dfb",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2263.en"
+  },
+  {
+   "id": "66a52b9e449c4e33ac645664b9d39698",
+   "file": "66a52b9e449c4e33ac645664b9d39698.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3892956,
+   "sha256": "66b2635e4800cde2bce7f62d96d058b85638c39412b6a389ef3b7f2f8509e543",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "6c7f9f7352788694041b03132cd1fa68",
+   "file": "6c7f9f7352788694041b03132cd1fa68.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4032179,
+   "sha256": "22aa86540f6c14d12f081bc3cee749d2a5918e6bbdbd311addbc76d2a2b8a9aa",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "7f729b69cdb784a797d75d8f6fb4b5c4",
+   "file": "7f729b69cdb784a797d75d8f6fb4b5c4.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2367898,
+   "sha256": "204d8f6774a25099c09baa905f33b266ef904830cdf0efd496f6840fe41ba689",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "c38a82278e4b4f80c0985cc4bcd088d5",
+   "file": "c38a82278e4b4f80c0985cc4bcd088d5.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3799206,
+   "sha256": "802a9098d533392ea85d9fe1ad2b0793eceefe32424a3e422f21984f7276f475",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "d5677278c446bf1e8885f52d1f587568",
+   "file": "d5677278c446bf1e8885f52d1f587568.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3283324,
+   "sha256": "43a6a699651a5c7c495caa5107f15702c76f207d3d6a17737256c045c266aa67",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "fa4d685a3c4bd59ea41ea74c9ed83c71",
+   "file": "fa4d685a3c4bd59ea41ea74c9ed83c71.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4343620,
+   "sha256": "12b056fb1ddc225e8af541291ec6caa8ec71d5f477d53d83b7e2a19dc36bb05c",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "fc43d1dfa30b2a528b8441c717371a09",
+   "file": "fc43d1dfa30b2a528b8441c717371a09.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2644028,
+   "sha256": "8100d47f1824a3f28b6fcf4d0f94ea7a857b9780699ca90ef686b6ffec285239",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2322.vi"
+  },
+  {
+   "id": "03a4418cdafc0195ab3837bef1b94296",
+   "file": "03a4418cdafc0195ab3837bef1b94296.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 5331631,
+   "sha256": "a4b987db674733885385e0dc55c8604260670b42e50eb7c0893e85ea0ddce9ab",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2324.vi"
+  },
+  {
+   "id": "430f3248451f3cf778a0d3a951031772",
+   "file": "430f3248451f3cf778a0d3a951031772.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 5624342,
+   "sha256": "2018120329ce355ded94f52c8a4b7119dbfd797e2565f48042b59ad6f72042b1",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2324.vi"
+  },
+  {
+   "id": "5ee7eeb4a18c09324d5f533d6b9eb54a",
+   "file": "5ee7eeb4a18c09324d5f533d6b9eb54a.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 7482287,
+   "sha256": "bd54a7256b085c1ae15f3f21e00e1eba043f8d26036bee06d8dbc7ef00372951",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2324.vi"
+  },
+  {
+   "id": "a23c17e68d59a327e55477296509f728",
+   "file": "a23c17e68d59a327e55477296509f728.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 5580452,
+   "sha256": "d6ecaea7d6e9464aafa1770977fef078d7a06cdf881d6f349ab21c1fa235151d",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2324.vi"
+  },
+  {
+   "id": "f4b9082ae80761634b8ccecd86c1bd84",
+   "file": "f4b9082ae80761634b8ccecd86c1bd84.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3823988,
+   "sha256": "3dad2e0f9c01545100e1253c62a218e48b4405ae99fc6f43631e19426cb8675e",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2324.vi"
+  },
+  {
+   "id": "646416c96c4e8ebac6db82e4358e8492",
+   "file": "646416c96c4e8ebac6db82e4358e8492.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4494253,
+   "sha256": "c8008b8759ca9784f3c726d0ccc1d079e7dcaa8657ae007dcebc2ce177a056cb",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2325.vi"
+  },
+  {
+   "id": "aca9fa6ca0a81f28183dde69257ef243",
+   "file": "aca9fa6ca0a81f28183dde69257ef243.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 5542004,
+   "sha256": "fd9cea7884f5ac15d589663e740149983ccd3e46a10acfa06b248e20bf802966",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2326.vi"
+  },
+  {
+   "id": "3c6ac486d8bfa5af2e9d57a39749e83e",
+   "file": "3c6ac486d8bfa5af2e9d57a39749e83e.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 603766,
+   "sha256": "ca34a1cbe2afd65b18761766c696b1ca203e46edc24cbe45f53aa39e8cfd11ab",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2329.vi"
+  },
+  {
+   "id": "876861849200bf36fcc1ee7e27648a25",
+   "file": "876861849200bf36fcc1ee7e27648a25.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2192673,
+   "sha256": "ee73140966a1d39aaeb57f8e6bac4a3714484fa23684f3eb8c44866af9798b46",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2329.vi"
+  },
+  {
+   "id": "96a23b0cb4b3f7fc0c2507fee6f64e3b",
+   "file": "96a23b0cb4b3f7fc0c2507fee6f64e3b.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2174965,
+   "sha256": "7e097adfd067c88c8fbcdf31d7f3135cb047ff3453fc1898ed518d6ce5a5ff51",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2329.vi"
+  },
+  {
+   "id": "0f4b56227e7e4865ba2265132076da0f",
+   "file": "0f4b56227e7e4865ba2265132076da0f.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2276381,
+   "sha256": "38e6dc90c25981beb563cb591d70215a3b2cb70798e16fbc06bb01e152e5b06f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "3a31da5e25b860eca93673650240c870",
+   "file": "3a31da5e25b860eca93673650240c870.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 1766890,
+   "sha256": "e6c6a29a68b396f283a0891b3c891a50e3321c12a7e803a4e2a45fd3c156595c",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "689d82783fe519f6dd2552d7005b9435",
+   "file": "689d82783fe519f6dd2552d7005b9435.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2340078,
+   "sha256": "e29011c393dd4e323cf359f5c0f658426740a22afb8b69cfdc3bbb94e7b5e778",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "69e2967e17a240d9918fb8f66627f705",
+   "file": "69e2967e17a240d9918fb8f66627f705.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2347498,
+   "sha256": "7041cca0081fad69ce404756f643ea59325c8d8b54eb1a6072f23434db89f2b6",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "6b82929abc5db0e8ade9cd5fddcecea7",
+   "file": "6b82929abc5db0e8ade9cd5fddcecea7.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2455513,
+   "sha256": "141f9999a749996588fd796c35456084a7e1813ea545d275b31a0477d5f96ee8",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "7818a23daf97f8b1a843b6aa0492eeec",
+   "file": "7818a23daf97f8b1a843b6aa0492eeec.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2449026,
+   "sha256": "16affe94c79620fd09cc4f8e3ea32ba4b929aaaf39dc17ba33439098e208388e",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "89362c156a0affb6e51af4f6caa9a5c7",
+   "file": "89362c156a0affb6e51af4f6caa9a5c7.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2245300,
+   "sha256": "6ec1431fd342bf7306cf34312ce9b663c9cf6761ecf3e4dd60da50a7dafd4633",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "ba0efc945d17024380926ad653e9f004",
+   "file": "ba0efc945d17024380926ad653e9f004.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2361595,
+   "sha256": "9bab191b256ee38031efaaed106b95e861ced11dcb45d7b14de227e1a29e568c",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "c70681a25e6ec7cdd30d51fdd21c3de6",
+   "file": "c70681a25e6ec7cdd30d51fdd21c3de6.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2295651,
+   "sha256": "50c9b31ba2c7b76f8c7eb1accdce43a439ea0b64d52a5e1af40888764d209450",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "d8da4cc511ab83e7b6efd879199d104d",
+   "file": "d8da4cc511ab83e7b6efd879199d104d.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2201630,
+   "sha256": "1da33f91779131d6f58c1229f52efe34e38eb3c68ba43215d0a07502372299e4",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "db2cd54feb477f6c5eead39eb8f0cfa2",
+   "file": "db2cd54feb477f6c5eead39eb8f0cfa2.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2244828,
+   "sha256": "eb09e30ebd9dc65d434497e429752b9b0783380b83955e925c6d2911ee177e6a",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "e0d8b9e9e671fe511a2aa9592ee525ad",
+   "file": "e0d8b9e9e671fe511a2aa9592ee525ad.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2505991,
+   "sha256": "391a33a9fc376b7cd3fcc918e4d8e86289426a76fad6b210810b283fa6dde64b",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "e8bbae456e4f388b7357d46824c89c50",
+   "file": "e8bbae456e4f388b7357d46824c89c50.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3713375,
+   "sha256": "9565bf4007afaa8ea078dfade4433f3e76af3e984c8a571ab861fd7e7ce5bd63",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "2330.vi"
+  },
+  {
+   "id": "0bc4eabd8c6c831d9034abf5aeba8fc9",
+   "file": "0bc4eabd8c6c831d9034abf5aeba8fc9.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3813262,
+   "sha256": "045c3aee67936bf7de78c3054aefd5cd21e7ba9269aaa389c000b95b6e471623",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "10715e3ac5738482373b9ecd9791d30f",
+   "file": "10715e3ac5738482373b9ecd9791d30f.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3052069,
+   "sha256": "35d44dfc73ec62ebfdf906b812fd66fd87a84923b867df96da5f42357a9b9b4f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "18d4eb9b6638898ffda7c11c48cfe554",
+   "file": "18d4eb9b6638898ffda7c11c48cfe554.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2739226,
+   "sha256": "2a95ec808c3003410035faf92a492ee69829f4c826511ab59b44f310b56bfa14",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "2989d4c1baf32aff7e9c37c35627e792",
+   "file": "2989d4c1baf32aff7e9c37c35627e792.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2887111,
+   "sha256": "4845719927aefc70ba2d12ad43425a40b554af9f7aabe393a50f057e88a9cc71",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "79f4b2b9f7f4cafcec334ebb8d75e882",
+   "file": "79f4b2b9f7f4cafcec334ebb8d75e882.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4232429,
+   "sha256": "9c365400a98c42412a2525c62586c6824625c9b0f147c9e09e103f1e68700577",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "94c51a83b2f7754d609adb76d9fd4916",
+   "file": "94c51a83b2f7754d609adb76d9fd4916.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2662474,
+   "sha256": "aa613c5642d90f5268457de466f84a07b41de60a3916fea496639ca6ad6e6e9e",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "c7b198046008892753e2f3666267f60e",
+   "file": "c7b198046008892753e2f3666267f60e.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2270231,
+   "sha256": "bc262d9792f688f9e2f853c48a5002ef2ac0638b093fb993c6cbdb6e1d4c810f",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "eff1065186a3b67f33937f4d36eacc55",
+   "file": "eff1065186a3b67f33937f4d36eacc55.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2921736,
+   "sha256": "2b374a053fb520a200ddd8471f48d99c2c73db130578cee9af4efa5864aaeaa5",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "41.en"
+  },
+  {
+   "id": "3e290137a9721408307f04beb1298ea7",
+   "file": "3e290137a9721408307f04beb1298ea7.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 2993803,
+   "sha256": "1d457adc2acb8e670950b5a08d8a62768bde0e7db0330f56ddc68505172fff5d",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "93.en"
+  },
+  {
+   "id": "7ee1ac40d9e2d54241cbc646dfd11343",
+   "file": "7ee1ac40d9e2d54241cbc646dfd11343.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3200880,
+   "sha256": "ef8b43fd48be8e5ad485ce222796c48ad5c32f3df5d85f33cfd441449fc275ad",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "93.en"
+  },
+  {
+   "id": "eb40752a77d799f783fd1f9b5e14299e",
+   "file": "eb40752a77d799f783fd1f9b5e14299e.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 7831032,
+   "sha256": "6b5f7f7aaea23c020a213fa83d243c538a3f22d382bd5277588b3090a5933ab9",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "93.en"
+  },
+  {
+   "id": "fec8e0134895bd71729322d1ccc82439",
+   "file": "fec8e0134895bd71729322d1ccc82439.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 5907036,
+   "sha256": "41c93a9339bc6d320b1365b9e610cd1eee30dbdd150d5d8936ce8a120d936c15",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "93.en"
+  },
+  {
+   "id": "1464d9a3aa8c3749daad39979c90c02f",
+   "file": "1464d9a3aa8c3749daad39979c90c02f.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3482264,
+   "sha256": "6958c51cc40696ef2885025c1ee3d08b4ea4ca9538af651e15af35743fadbae7",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "94.en"
+  },
+  {
+   "id": "1a6ede273dbae86f7277daf75dc652ac",
+   "file": "1a6ede273dbae86f7277daf75dc652ac.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 3102822,
+   "sha256": "d542271f39c9c747554204b853622ea09623f427e362f0d3603d4177c4472f38",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "94.en"
+  },
+  {
+   "id": "4ee185dc723558a39207e68bfe909a2d",
+   "file": "4ee185dc723558a39207e68bfe909a2d.png",
+   "type": "image/png",
+   "group": "recordings",
+   "optional": true,
+   "bytes": 4705962,
+   "sha256": "b4cc83fb52797a75133b375d061b96069c9fdccbb129287cb49ee6de4a6125d1",
+   "mentioned_in": [
+    "tapes.json"
+   ],
+   "book": "94.en"
+  }
+ ],
+ "site": {
+  "a/bell.mp3": "64eab5b6e090f7502eead3bcca84cf041222018f256a0c37a277b6227e072d25",
+  "a/birds.mp3": "1e395885abe16cf1ccbe6a5b5fb6bdc60cd962be6069120b7a0e6e5a35b27b67",
+  "a/cicada.mp3": "6a583d7ec86e05cbea779d902cb09e539896b78f785fd44bc0cc074e522c7b68",
+  "a/cow.mp3": "7800c28cad802479936adf6f706e6f23ce0f5e35f6b36a5e68e7099808413f7d",
+  "a/drip.mp3": "683b04fe26325274715752b3ca96a51e1a817003f307612f120118c461e24477",
+  "a/fall.mp3": "50f30bf8e627f48be4bc4d0633a9b1c08bff97a1473a5fc9d9de20ac1dfe55fb",
+  "a/fire.mp3": "bcd584e73a18dc319596f025426067920f3ad2afebbb659d626f942b29d017da",
+  "a/fount.mp3": "0ee3df0d6d7d996caac6497d6d63ac0a53ad0a1f05123445c0ada23b533bd8ef",
+  "a/frogs.mp3": "2c8c3c557ab6ed3e7e61cb677c15c501aa353b8658c7c0c22065af131ae69569",
+  "a/lap.mp3": "93ac5f83b8e91c6357635ea2b66f7d98c88df543b665b0a02e0634760751fb15",
+  "a/leaves.mp3": "c694ded625a3af16557d3641a7ffaff8d8c6cfaa91666a05f50a6dba9319053d",
+  "a/night.mp3": "77c2631783b3388f5cae3a78824a864addc0c2162cda947483e5210db3fc0ec0",
+  "a/p.png": "dcc4b708d0ec90e6886a74b9f71ade3a4d754ae9a26f7bf0618100332a2e32ae",
+  "a/rain.mp3": "2344bcc386b4c6f503e09507ad1e7d1265535c49a17b689daf74b7f19c7643d1",
+  "a/sea.mp3": "281f0fc25e61306b62990a55398b3b9695cb8cba7f08cac85b786cc41fcd8fa1",
+  "a/still.mp4": "949e0e8bf8eb9b8db3e2feff34b78a75c6ec93ebec9e52863e2b70d7f5a0cc53",
+  "a/train.mp3": "7c3fdc12c07cea0bbdc16ff08f85a6f47700837c3dc3143883992eaa551d0f4a",
+  "a/wind.mp3": "8a1f0fda5e5cf1e78fe33c65437e449b45dc3ab1f5f285e984cd2e7f594a79f6",
+  "again.js": "bfb5946c295e9e68759301d88a7606f8af17436b5b3e386b034c8726ddf0f118",
+  "ahead.js": "3a88f4ead2c101dfb6b967b111bfec7da217c8dc1085a786d5847c37ea3cd808",
+  "app.js": "dca402e29b0e6ba5dac449263f1e933aa5eb6b4624dfcabe148ad9d74879b666",
+  "b/p0.png": "d6d1a017040b4f9a445e30d6aebf9ada6ff92d13132f61ac6a1d8df728146aa5",
+  "b/p1.png": "af72f6e2e485c19d930cff082e5257d9e8a7634255ec7d0596149fef52c2372d",
+  "b/p10.png": "658515e1264c9b2651b8dd46865ad1ef233e559d79bef82347d393d3e61e6e4f",
+  "b/p2.png": "807bd853933508f8d64ff776935b8ada9f601fc11c2325a923e35e938b868c11",
+  "b/p3.png": "667ece4b7d5361c722e500121f7e6d73b6a9acb7ef96abefe9f7c80eb0806276",
+  "b/p4.png": "31b5dae776233c1f7d957cf6c67ceb76c50c9360d7c5af3f8b9b0b781009396e",
+  "b/p5.png": "743e77576ab0eea183b56a8c811bdd771f20b3222ac5793e381f5f37423e7b31",
+  "b/p6.png": "75e36d713484416dbe6690bbbb026162edeff05ede2bb91107fda2d995a6f0c3",
+  "b/p7.png": "b1ead7a2803b3f8618b9fc057e341016a5004c30a60a53b91d0c7db93cd6c23b",
+  "b/p8.png": "b58c6839fe44c00dc6a953f9038e235e88fe4245b81e3a0e5e5f41e7b40a1e27",
+  "b/p9.png": "3c28b27b94121c3c200aca307cae12320e3dce3dd0b8b4b5a28569c7916fb60e",
+  "ban.js": "fa0369c935491b9e8693c185a03cd1592270af095940d57b598380632230ed4f",
+  "base.js": "8762754de2fa87d05683bd54e66090bb13d7206761edb1b72958e527deae575a",
+  "bay.json": "8647c24b1ba844d04d06eda85b79518dc48c53b040c9cf61c636b04e91367019",
+  "bloom.js": "af3c73466267e80534437b1d8df832d7ded40dfe4613f335b766c4b1d3de0f69",
+  "book3d.js": "8d68c5325e2b9f267db567918f057fb5d8b66db0cd6a74c3e79bfc2d03d6a2fc",
+  "breath.js": "15547aad1436440b2e8d616b62cefc143efdad47523f610b06864b3b0562e5bd",
+  "catalogue.js": "904bc273e341f4c730ef175c289ca42fa6cb7c03d5a9febbf750119ef20f39ae",
+  "cov/1.webp": "48c4113672fa972b82f844bd8688f9e8693c7ef95763b73986e2b8c04cb54097",
+  "cov/10.webp": "896dc643243e18ea8092e3a0143a9063060914a4572a17920380fedf87d9d024",
+  "cov/11.webp": "56562a4f64aea5c29fbde679d446ba170515b794778f6a07522bd0780817ca2f",
+  "cov/12.webp": "14b32f779852931b92e17b1e65535c8e551750b27f4ff46715b0d88594e20460",
+  "cov/13.webp": "ca8da756cdf90e2747fc9cc72981c7b914bb39b8bffa1724b4a69621756200cc",
+  "cov/14.webp": "3baa03ebfa41afe450db8774984fc4be3b4a5da9017332927825685d33ca319b",
+  "cov/149.webp": "d90e4d82c3c148734c14fa81dbd1622b8d0258eabbee6b29626c21fccccafb52",
+  "cov/16.webp": "fab5fee3bb86725728c669122891e6e53d22eefea4732194807f239a69112083",
+  "cov/2.webp": "06f75f7a76c2035a57bdfa71eba41192cdc418b578ee401a556460310b3ca929",
+  "cov/24.webp": "bf01020d1f2400e7646fec4752c7209984b8ad7fb680d1b28a3fcfaf4a720a3d",
+  "cov/26.webp": "9eb0e8900458e764fefb5152c0271e4385d678b54fd46f6ad6d22e5b832f342d",
+  "cov/29.webp": "7c09682d09c8d9d0d2e1016d32d20218fa53cc747e9039144d77582659efe8d3",
+  "cov/3.webp": "2b0431a4bb0d9f3f98cb7812dc3b057dc80c3dd6a907c5816a2f03995ee3a7ef",
+  "cov/4.webp": "9c2008474371840e2324f4792600b53d32eb9f6a209d3eefd3e78e1c74b65dc2",
+  "cov/41.webp": "b99271e44e13d9b014848c0bf271d9daa1cb8af6ce5804df5696cd6e381e9310",
+  "cov/42.webp": "a9db63440f723ea392ff41a7de1a6c6d5b35afb337ecd6d4dfb19dcb9ed19ba0",
+  "cov/51.webp": "77265dd9e44b04ad31cdf5c92db265e1dc75b995532cc427365f6d17bbde98ad",
+  "cov/52.webp": "de4990e8308155f7b7084bb33dcaa301247ddea5c8ca60c8389b192cd21f9970",
+  "cov/6.webp": "8dd7cf4bc6e3a7aa4cb6a74ef234df0e48e4fff314d2da2c6540270ad6695c2a",
+  "cov/7.webp": "c94846fb02d9f024b3196e58f8066fede6351154528ac7098f6f4e47374d00a2",
+  "cov/71.webp": "0cef1f1cd9de87d1338b26c8a6e6dcb299fccd84cbc1e19f4e9a7b9976546d48",
+  "cov/76.webp": "e82e1c731ab75b1d6130e6f59d046c0298b366d2042a270edc9fca575913d75f",
+  "cov/77.webp": "36368a3743a5b76dcdfe9f1d845f68058c822a538a35dd4f71495d15a7aab626",
+  "cov/89.webp": "4caf8bbd1f568a337fd9d0072e6b5cb29b9cca5d701475deab86cfc92f2e77cb",
+  "cov/9.webp": "a303ce0dcb07c2706bbe6d1ab03baefa97b333e3a751f7b57f64a80dc910ab9c",
+  "cov/93.webp": "c80f5228a97b33265a9b06b608bf8c1d06e8f9c7dcd3ffea84a07dfe08565946",
+  "cov/94.webp": "087e5e2269b51d0e1ab0c3b68e5dc6a4894f788d263f5fa898f3cabb6b19f052",
+  "cov/95.webp": "7175148bc39a3a57f046019737122784678fd49f44642dc7ca2db18d5d61b6e7",
+  "cov/96.webp": "467d45115d5020beb80ab645f8013c7d047922ff73d5474bb763af6b9d0b8bc6",
+  "cov/98.webp": "c0615cc2af06136b3133edae665c4a5c8c3fd6dfaf63d391c30c3a0bf2f4c88c",
+  "cov/99.webp": "d50a2fdbe42f039d391f9c2713d9d88e65af1c3cb0f3a682224b1892bdd9ff2a",
+  "d/0.png": "2415c559344c8d2a6d519ce1352e7632d03a2efaaad19fb1cd7ca210f17ebf90",
+  "d/1.png": "1a5e7588d69103657bff368565e9854e4058ce251325c6a041e0e7fd894adc29",
+  "d/10.png": "1123e85c37cc7f3f0d0507cc0dcf48a39ae22f283a4586fb42b350da30ae1c10",
+  "d/11.png": "ef1812101c3490ca85c586b58b0c01bd49adb830a2f11d9961f5b4d406bdf1e3",
+  "d/12.png": "53fd3d931b8a31a858a7807cb9dc8c11d5b69da2429a2a8f59c77e3053840229",
+  "d/13.png": "6da5ea154db6c8b25ec967f22570a1703872a683e17c5b0f0fd78118a050288d",
+  "d/14.png": "12341cd83392e846db8ca3972b9644a78be1482415ed8b885f43e48bb1345f5c",
+  "d/15.png": "d02f0f56ddbae3a804ecdbad1155faf06bea3d23b6962a4a0de4895296699963",
+  "d/16.png": "94c5c7a8a8ac84640a8d6143443fe705ac6e9c3b6dcd393ec5436eb5457e911a",
+  "d/17.png": "00b7d45de0a28d6be4fe1c527ea7512dcde205bbcf691b79acce338aae20c54d",
+  "d/18.png": "9e9ad759e868d7b9e2b275c268c55188e3ee68bc1a87592cc1a3e999e5f95620",
+  "d/19.png": "4fb1eab2d2b5e7c50e95de9d2fd47e55c8b173f030019b9c332da31866bf6989",
+  "d/2.png": "20136f1308fabd0ea96084b93c7ab9d71e08ac676265943dde9188ff3e57abf7",
+  "d/20.png": "2541f8b0fba72d2dff4ce8cf4e0ebc988d8f13af39187f299757b947bcce748b",
+  "d/21.png": "7e6792e4aa8f66fea746c98e50de54c3d69f588580b2e5ad66b218cb80631856",
+  "d/22.png": "8b2c8f5ed27234ec5081133b561e11c23fa158a96b738d5a15b638e9abf7c233",
+  "d/23.png": "80d9ab7da1b72ad8325e4b89bc06472bd136c2858fe4c7a1336e5a4b78a696b7",
+  "d/24.png": "c26571279c4c8bd88d8dc8c45d07a6e1bc4ed1276fd3c74321c336df62ad5bff",
+  "d/25.png": "14b14c0633afcd20bb8702b3d2926a224840b7573f74927e31a2d61e016dad2c",
+  "d/26.png": "906f93165949e6f1fda2417d234eae4656a30f6e476d9639ef43474f2057ee20",
+  "d/27.png": "953aa4170971cc456707028df67501061c1a0046a1de5f256e6a45267e2976df",
+  "d/28.png": "048cc6fc51dcaf11043a345d84248901d20bfac8d58e6d9b4d23304ce2647fb8",
+  "d/29.png": "0c2142d2ea4e8a392a589141ef4c2e1b6f804de8fa1a73025d4aa0bc7ae06299",
+  "d/3.png": "bc1699c51eeac0f67642993f73e24be847d837e7a336ff3a7705644556e4094f",
+  "d/30.png": "02f97d5c8b19eee61b0fdfa500a8c37f291b78a76e3b28a93501c5f439e60ffb",
+  "d/31.png": "7868777f5b4a7a9ee1708cd84ec292da69dd2c9d13504390e37a227aba68468f",
+  "d/32.png": "e4e5f9aa1a56933a3ca637503d125e180df7b58834f850d7bfe0ef3ed8c43a30",
+  "d/33.png": "e37aee47a2f654db193a513abca6fe82cc70b2654d06054ce0a250919e38fe9e",
+  "d/34.png": "29bd8cc0edf2f6919bc24224852a8f7be00660b04c1ffa949c905c164517c333",
+  "d/35.png": "91aa5585490ee8c6bba7a4b48d3a892fb1ca043cc84a25735ec959a21f3f39e3",
+  "d/36.png": "219dedf1b7b2d90422119e25eab12d225b4a1ab720c13b84c1b005d2a1713974",
+  "d/37.png": "5c67909294310dedcaf08d64d3f2929e7e14256602f477d1275148787c9b6915",
+  "d/38.png": "7172cb8878e599f4386b46dc74c463bbdcc756b77fe72484ebbe78e3d8edc80f",
+  "d/39.png": "b342cb7dee912278a659de4b8d32ca57f7dcddd075d2e5baceb1475c07e191e2",
+  "d/4.png": "b221fd1eaeef8b0dd7c34d7709bc0047f6052008ca9d8698fd92b82e6e2e09e0",
+  "d/40.png": "39ad494f980c0b17c4c54f2d69d793ca970570f24f283cda336949c0e187e41f",
+  "d/41.png": "e78d458e0a1531a296f362350d95600e9fe227e71dfa402444d074cde3ce5260",
+  "d/42.png": "e1291c3935d6a1c9ad3ca0196b65392153d1957560ae53bd67f2ae267e78ed93",
+  "d/43.png": "f33d0f2a139e1ddeccaa7bd8d719763e1330953688b19e126bd01ff1408e8bfa",
+  "d/44.png": "0f2d47c17087f4028f8716f6afaa2d8f09b40121a223c36ebe480648c89c5dad",
+  "d/45.png": "909cddeca4826ca673cc9e1aab144d59bc46429c98d51024328d2eadf974d9f6",
+  "d/46.png": "9595f5adf54f883ab690b9cf46dc93336157792500fcdca79706a33373cdfd5d",
+  "d/47.png": "f979c7e06351cd0f57844bc1c77df634090e6e519f5dea6254221f754b0cbc10",
+  "d/48.png": "ab9a44cf255951a69785a4a7853766000689e4e678103a0373f8d905f87f5848",
+  "d/49.png": "535ea4481e6091dfa8507c4a70b98eba1a05740d05493673a68829714e1e30b1",
+  "d/5.png": "56a042298434527fd2932689daca93d8e5d97ce9c3d6b1d8013cdd8eccab2621",
+  "d/50.png": "9838921bafbfe16050e25e05039c704c17b150465184bfe2dd3851a3bdfb74f7",
+  "d/51.png": "2fcb50f4cb8436a578a83133a452dc99831b7c0b0b0ae07590a0ce529804d01c",
+  "d/6.png": "d7b9604eaa36b6065bcabcc8fac29ebac03921e6df4e24ff1a6a5ec8ee18b74e",
+  "d/7.png": "165c43e083d60f9587c87c9bcc755583582e5720f673334b61da231ad64ad220",
+  "d/8.png": "d14a88daf33b7b7032dc8f507d99fe183643ef7d67e8c993c05022e550579784",
+  "d/9.png": "3485cd9d239682c1d8405bc2e37c878e0c6ce9723258bf978af6820ae1d49bb4",
+  "d/LICENSE.txt": "5555f01437ae24176e3fb58d668b20d0127d14cb6b7ac58e30273c2e6a731f83",
+  "d/i.png": "7c3ad65cc8e3ffc81856084cab2babc8b51a91bd3f84eb903146c543b6728589",
+  "dict.js": "212d935f5a6d606fa351b31f5294e2e5ac20ecd3334c50fe958465811c02979c",
+  "do.json": "715ff14a5d6db9dbdbac4e204f941cff56e9a89596b681ee024cfb11924a0916",
+  "drive.js": "a6d9597483f60a613801f98f6f0a471290ffb81ab921587c0d85bec8e23aff19",
+  "en-w.js": "58e1a66f36d312afff0c87cdc468a51845ceb5548b01be918f0c918544d9756f",
+  "ent/ent.json": "c3bd83060d8b9b7e0f2a873ece63cdaded443fbfea912fea262c037152d5d178",
+  "ent/la.webp": "4ab4a27a227017fd969666f5db05c8a62a546e59ab8922b7911dde71ef29a3ee",
+  "ent/lb.webp": "a2155702f38c075b1d7a8c69a53c31dbb83748e550a34ff15940e55d8f5d0aad",
+  "ent/lm.webp": "0f6f4dfbd876097dac7a0e6083c8dc26db7a83a980e57499c27e2d09f57b46cb",
+  "ent/pa.webp": "da4528ddc81b8451e3ff0faf8658bcbc9a1792860c23f3f1f060f415ca9687d3",
+  "ent/pb.webp": "9891e2c7083cb7c2e719dd20f9e404c22bb5f57f3af6773e0cd43a3f5040c44b",
+  "ent/pm.webp": "a675cceeba2523827792e47794ebfb2468d5158d3c16e86df75d1d1152186a1a",
+  "env.png": "3943f1603710f2ac38d056546ebbff8c8993126da54a1f32dbb9daf6e4e51076",
+  "estate.js": "689f7fe45d2698e217179d8b2c8e122286de1d60cef99a53c8ed3fa6f6655d08",
+  "f/cg-latin-ext.woff2": "91a81cbd2409be3a0927b213f64fd0567273544a34cf44ab5a232978843aa84c",
+  "f/cg-latin.woff2": "3065ddd1f0f1efb670bd70b4feb7a8fbd3355cf3daa0f1b7797060a20bfa2c94",
+  "f/cg-latin2.woff2": "e3dd6b4df1ca134070704cf4f97ebc9cf097532e3d047a62147022f65a502301",
+  "f/cg-vietnamese.woff2": "91cc6c50810180b9e1e750eec8fddd0c7f5534de786a4d4377526457b859d9dc",
+  "f/cgi5.woff2": "113f4a4b95d58cc79a3023abdc97b57bc5f94f72652e26f6959d50b1a1fd3e2c",
+  "f/cinzel5.woff2": "4a7eed58f0b6787197d78585124062f25021d6ce039ca0a501af85ba19a140c2",
+  "f/lora-latin-ext.woff2": "415af23a2bc091bf4ed734687cb3a18a52392b79a89fc16d06d7ec1da63913ac",
+  "f/lora-latin.woff2": "5b6b39f458d6b68a25050d0988bbc188bf6d596feced72ee29146c0d110d0c36",
+  "f/lora-vietnamese.woff2": "e9e116beb76b28b6d15ad0fa41d462870caa5bfd97b6d6e59657a3775ade57e8",
+  "f/lorai-latin-ext.woff2": "2ac6cbb6f482db1e3358e8823e714408ed6168205abc808a632ee26f44950484",
+  "f/lorai-latin.woff2": "024e809559cd6a97074078ec0410faf02fd1959a55ede051f8972bb92babf991",
+  "f/lorai-vietnamese.woff2": "9fe142e4a779ce9ad06d164177b0e044e88bbc8ac69b89f514335311af78b06e",
+  "find.js": "0acd8abf0c75c593c75c18ed7448c594f3639df4ec3f7b96f92ebcc221b425f5",
+  "full.js": "40da473fb9d6f4144a70ad13f2fb321f2858f082c28103f010c16c1b2184fed1",
+  "gate.js": "54cc655c6b5d4592f0cdfa9cfbdd6c8da11cf7ad2b17f54ee36246541a00ecea",
+  "goiy.json": "6b10e625a60aacfbecbe4c84ac37ce21c033b4557b48cabe705394d70b0944da",
+  "hour.js": "26368936a41ef94a2a40244db0abd0694781517aa21dd1a8b767d6862c8eca20",
+  "index.html": "335826086b1ad468e0ce74b16939929a29972cb4039797ce38c88dc15245e0a6",
+  "journal.js": "d999cf06f0e31b6430ad502683b40378a118fe15973431410e7406d125613cf5",
+  "kept.js": "bcc6d9219a72acd93ba157421399a48dbfc0fbbd62057b3908a41f4436e4e156",
+  "kho.json": "da51a355d621e460be267665c14383dea33e4bba42c07ca55bc2846c3b3f53a5",
+  "larder.js": "6e1c34727094201319c08c5be6c4a6b92e0a693c59e7a4bc0a59449848feec11",
+  "lay.js": "c6c5abfcc9a882fe7d996ddb49670718c8c84730eed793a0f23132fe91c33a05",
+  "leaf.js": "25d9b063fd285062adfc7c287dde85ed5052816096336e5de3e1b5438726ff63",
+  "lexicon.js": "f0f23b382c0ae3a672ce327bbec8f5f6a53551f08d3779d493b0488cd0cf2e42",
+  "lib150.json": "7f7b1222acfcce3e8155cd4fb4435bd4cc8489cc8ff3960996637dcb7c0074e1",
+  "library.js": "0669d582d0b74ce263eaf6e7db9f5220d45eae2568e8f8337b850786f9c6437b",
+  "linh-w.js": "4c4f384a0e93cfb9bbd8acca977424ecced9184dd8aaca3210726b8611e2e929",
+  "linh.js": "3b8b10d96fae130e7302becfbb3c3cdb856552279ff1b3d8b1acc0ccb0cc164a",
+  "lm/bay.webp": "ca9163fdbfe80c4daa3301d587d3e3030c992567a49acc94a1ac94fb6bab2993",
+  "lm/furn_A.webp": "76c0629b03351b212ab0f50fa9ee7d7445e50f53bb625068cb890acfbcb5bbc8",
+  "lm/furn_A_s.webp": "728c01b566e8ccbb586848decb7fbca88e7a5204209f953f41b4948dbbac3927",
+  "lm/furn_B.webp": "85db21d9cfb317e29b99d790bc66dba9e8592876b9df67bdb25b902eecf523a2",
+  "lm/furn_B_s.webp": "51b3e5ccf49372e6310c5baf321d335e1655ee73df1f6065f7efd6d10edcf7e8",
+  "lm/shell_A.webp": "45446ee858d593ca847795711e5f3657d6a508eb19b28137bd4c1db99c9ed4ac",
+  "lm/shell_B.webp": "625f8cefc539d7e63fb109e99f12ff867961c9f2ffe5f5875d7e85f3cbfdd22f",
+  "lm/wood_A.webp": "97d08f51f980f4d552de4b26152db2a73e2fc5897002d7fda3079bb368d81f45",
+  "lm/wood_B.webp": "35231d364fadbd265dc2309335fe363595100b95d33508d705bbdbb6862ee745",
+  "logo/icon-180.png": "38a7d902dbae08917c4502ab5fb4bd85972a14f3cac294d90cc9c4e37e78a065",
+  "logo/icon-512.png": "08c578e32635472f2395af472bf34a72465bc97cc3e1a4a3a0a11a1ab3b9a87e",
+  "logo/icon-64.png": "c08138cca53ca8ba3859524393ab4802249b19aa0aad64558737fbeb3252ad9c",
+  "logo/thumb.jpg": "38d7213c802d6177a3ad2c002b446b0e61a4d23a20caa68f74fbce6fc3088775",
+  "margin.js": "1ace858804f5d9d6fc40e0a834e7e5e3dfcec4badcb93cdc3f4e1f57e91a8c13",
+  "music.js": "3d2dd32d212534ff6a09945857f5e0e212a830d84b058bfb1b63947652eb043f",
+  "nk.json": "6db4e8cd5cf984b3fda139f98876e92fa39cde4b273511d44c92e372ab09c439",
+  "notes.js": "7ecc70594cdbd0a39b224d339dcd589deb2eca869ec0ad10615cc72d0f082e97",
+  "openings.json": "7a14d420cfa69460179e7711808705155a1b5060e3625c767530848b0ee19ed2",
+  "own.js": "4f264e3f617e94f641a5e6f3e68ffcb707a842358bc0d34d7f18c2c4bd6ebfdc",
+  "paper.jpg": "316505b1fbc11fc4129c3eeae745035f6578714d9ef63215766716e98e2e56ff",
+  "pdf/LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+  "pdf/pdf.js": "44ec6f011027ee77791386b66c14876a5fc29e20bf0433c07c6726fff7212b72",
+  "pdf/worker.js": "bd88805178a26c729db8c0107a5b630cb900ec070f4d8c7529a3e45530afd41d",
+  "pen.js": "b7d77f1100396489ff456d7a3e6ab9fa536cfef3f3371700a4b40b4461803fae",
+  "pick.js": "5ad5585bd09ab321c9fc2aa6e83f0dcfd54c8f2763b5b55c24ed9453913512ac",
+  "place.js": "983bbd90c10e4b5a6f711834e8d419c4a813f45d6d34b38b39b22bc728bc6b85",
+  "plant.js": "566f16dcb54159a2cefb688e9bd4a92de27a62c6df51cea6ba3b9793f1bb38bb",
+  "plates.js": "fb5dd94946c9780b603646ad11d3f6044e7bc0cae9312a4ada9e2c8978dc70c1",
+  "r/alp.jpg": "8809ac23639087ca9310ba659db7345c6b28b1236c1c51b967ead6edf3f39aa8",
+  "r/amalfi.jpg": "678f8ddaafa5cd9f6b025534237388f16a73627ada1b7aeaee17a31cea09816d",
+  "r/bali-bale.png": "4d74d43c9b6a071c11665cb5df3fce2763fb3f8fbe55c0e4f4c30b74cc77d2fb",
+  "r/bali-lounge.png": "04cdf10b70c782d7202a21b878eb0065fe5b75a322c79aa4762c3907efb86b60",
+  "r/bali-shore.png": "c396e2123bf8887b382577ecd7dc771acafa1d6601e3b3172eced58f903e7b47",
+  "r/bali.jpg": "b61c616674fafffdc732c2b175d4246229aec2d3a79ff993b52d593e6cddf995",
+  "r/bfly.jpg": "3bf6531b1e205408775ffbc9e40a770aff94a6a76fa511cbc523a2f5bfb1e422",
+  "r/bfly.json": "b5900a2633373d73f8b9838f53f34c1904f7952e13c1b667c04aec3d79e0b748",
+  "r/credits.json": "ac01630c05351fd426fe0d3623c4cc4fdf750df57e45b1c781b15c80abd0e311",
+  "r/cup.json": "427469d01a5aeba5024390b3b6ad2241fc686c883456de49eefe19b364b84b72",
+  "r/fire.jpg": "de60ae4f874b180d1dfb2bfdadb3b131ca6ab901b0daaaa9de2a18488dcbdac1",
+  "r/fjord.jpg": "5a1caeb7418365e5f16c227c970e9971decfca6c9cbe947178ece229e50c423e",
+  "r/glass-bank.png": "c5f07bac81f865c139e8bd72955b511dfa045778bb92f62d40da323723997f7c",
+  "r/glass-ham.png": "9614a2b8d613bb0db816ed233f1d8a29ec27e194230b777377383f95846abcfa",
+  "r/glass-koi.png": "5dc6c306d6941f776cd79247b656a667ab0bcd997bc315d9bb740d22ea7b926f",
+  "r/glass-path.png": "8dc66c1bd6092f97fefbcf1deae3ff16cc5bb1ea9af9b0fb83674e92b8af4ee4",
+  "r/glass-seat.png": "ed2308edc5143820f7de9226b15033f6e5edd4a5021f5831456f7c486c407fdd",
+  "r/glass-tea.png": "2bb04e06f5bebbf2401cdda2c33aa0936e0659838c441861e2b2ac4e56edec29",
+  "r/glass.jpg": "53776567d8155dcacda28d1ade8031e4140727b87e8b1daf8d6395f2644c139d",
+  "r/loggia-seat.png": "f1dda1970552a02848ed5186ab61e5c38854ab50ace7157f6eebc70de3dcfdee",
+  "r/loggia-shelf.png": "54240b96908efda5a7896e3c231a037f69da140fc1bde3521bade27af91b99e1",
+  "r/loggia-terrace.png": "88454341d2799211fe4731c86f0aa858e2733c573de4e6bfdeb85e9cb70824ea",
+  "r/loggia.jpg": "e536bad36c416df88806b856f7beef0727f1b29a85a3f6ee7fd5f9e47cceeff7",
+  "r/map.webp": "03b1858b85f65a4f9ac77cd035f465213f8f596cf8b61aec2e1cb76f51539a85",
+  "r/obs-balcony.png": "ac068f9d5a60196dd3e08c6909eb90cc46e0fe436ddc46b9007d6dd004d2574a",
+  "r/obs-chair.png": "7700f04726cf9d91997e3f88fcc53145658961dd9b98d4c74ac1e5a58fc4772f",
+  "r/obs-scope.png": "fa92cdd03bcba078f6932f440c0e751c4b0b0b13dfb82f2f55ecb52bcdfd9013",
+  "r/obs.jpg": "d5a84a99a1520b2a15556469b0fde2f48515a8196b995f87a1e6e5bf5bfab555",
+  "r/pots/aloc.webp": "2f744b4c1b2458709a4f77209ca652e0d2023fcccf5d765edcd850971302baf2",
+  "r/pots/anth.webp": "dd570e7345fa5dcf2569faae0052e4a913222eaaa1e2a69418437d1560d7f2f6",
+  "r/pots/bana.webp": "b61e972d6870ef089c095f8b3489878a738bddc9a06855f2d20866c957591480",
+  "r/pots/bird.webp": "5604af2abc0ea708a9fc1466d9a3cf570942b93ef7fab3766649feea66905776",
+  "r/pots/bro2.webp": "75390e4503f09a048c70a0f10bda7aa62e22c04ef58cd7418a8973f08acb6028",
+  "r/pots/brom.webp": "53723f02e01e1b045362856a7bfb03c59d2ccd299e35071309dd7a0d1e32b1d9",
+  "r/pots/cana.webp": "438c3a50b71554a46931a7343033709fe6494be6f102302974450bc9152a5730",
+  "r/pots/crot.webp": "4c0c0d614a4ca6356be759465de3f5d9edead65dcac03e0f9768f7e08b8cc2f8",
+  "r/pots/fern.webp": "5f5b01e6a143d2e0cb71c3aaf31ce677fdb85a447b06c0dfe341fa4a08c41816",
+  "r/pots/ficu.webp": "b3ef92818787bd26c2fd444a832e38c9012d1271991a8237a475dd857462d699",
+  "r/pots/fire/aloc.webp": "ad563b282fc319ad12219f4ea5be97ffe6c5a0cdca8e3782d8c2c9b709f25fad",
+  "r/pots/fire/anth.webp": "d50de4ea47ac740cfc9829b508783998a378e72e3df19a5eec161e882864ab30",
+  "r/pots/fire/bana.webp": "f36d46e13740985d5095ac3a1c22409a2f2534566fdaff0195301858e7a4bf89",
+  "r/pots/fire/bird.webp": "bfba4fe6dae0d6acc89cf4793dbbd70801cc7c51d51326ee12053994cf8f1b53",
+  "r/pots/fire/bro2.webp": "d8315f26c846292b4aa19a47c5de0a82df9c860b5635f9de6904078e2ad226fb",
+  "r/pots/fire/brom.webp": "f2fb34ef8335ad5490d3514b0493168d9c5e23d0f19a9df797b4a24822ac91d1",
+  "r/pots/fire/cana.webp": "85707d497e989438c70b20936cd03680b45535544969391177dec52860fcc677",
+  "r/pots/fire/crot.webp": "c87f3cedfbedddbb6f68fbed14c195ab0dd144eb38e942b8bb6c77ecfe282e45",
+  "r/pots/fire/fern.webp": "15102abceb7819f481ca95042177119bd810f34b3d421570c7b67286a88ee875",
+  "r/pots/fire/ficu.webp": "43afbcef7892c72ea85f5584419a0d950a9a16f3daed0a137105e9a97a47a626",
+  "r/pots/fire/hibi.webp": "74e4af542d6508d6aff898736f977852f1db57489e071bbfcb3471fce8ac009b",
+  "r/pots/fire/mons.webp": "2eb21dcfd389158887df39dc6ac7c87d85aa6ed609af26b838c974045d694855",
+  "r/pots/fire/orc2.webp": "f2cda393634e303b0950e194cbff596b186ac5b2e4cddcabd45978d5e94c4685",
+  "r/pots/fire/orch.webp": "8b759406790f1d14e45bafb3289b7ca4c5e3330e62c6775f3fb9db27455b44bb",
+  "r/pots/fire/palm.webp": "03fcb801bf8ade826d1fdab37e2f130226f70bffc313425b23f4e0bb7593814d",
+  "r/pots/fire/plum.webp": "3328d6daf3d2f3033f7bc4c243426cc6c59e3c05773946e6d056b06477bfb890",
+  "r/pots/fire/size.json": "82d9ca5f8ed0e2e1fa97bdc4085910002422ae166f3fed7401ad2e22c22798c8",
+  "r/pots/hibi.webp": "98a20a5fdf9b49b76682f64eead3ad3cbb435175dbecf97f7237bee9c6df5516",
+  "r/pots/mons.webp": "bad43cdc41955a2f8249a50b23303b7a5641b1cec972bab492d475282230f7c6",
+  "r/pots/orc2.webp": "73100211a738479ee2b2899bfeb8741d50743172a09b60789031ab0cb59dcd27",
+  "r/pots/orch.webp": "2903ed24d248878400f395a58177e9077460ce30eb9c196c5be115ccd4d62bd3",
+  "r/pots/palm.webp": "4fba4e7d578b13f07d1fef182bd6beb3429464b8e73aa9497ed8d35a86cda4d6",
+  "r/pots/plum.webp": "72235bdf1d9e64d27f0f3e4caf7b4ee903c586e70ae7c3b79712d07882421e59",
+  "r/pots/size.json": "f23953534fd7fd0d71e406c6efce415e6d68eee30ced891aea17c6fc48ad0f82",
+  "r/prov.jpg": "58e333ef516b7af4862e9db8a31cbc0d008d607ce6e65a9bf56b7b6adb8682e8",
+  "r/rain-glass.png": "af43f764400bfce720d304b71b47e382389be9516139416804e602d96690b53c",
+  "r/rain-porch.png": "59b3a7ebbf69772debae142d499a50f5d7e6d947e42fe32a136294cb80f8bb07",
+  "r/rain-sofa.png": "1f2f4946a7867fe1ecffb7c4e6bdaea4057b0d42feacafea9d92a53aceb3f3f0",
+  "r/rain.jpg": "3422abfeca8d4d417aa562a4af52ae66b2403b37dfbb19429154b7d617c2cc27",
+  "r/stars.json": "c778004718a283657987e9d2a53eb0a080311cb68475634b5ca87c2afa627670",
+  "r/tea-engawa.png": "e4c519c4acd4b811118b116a7636b4af9da38c03ebc8ccd702af6589b11e6864",
+  "r/tea-mat.png": "def31b21dfa97dec3b4307cfb8f637b8584da3ec6ab247d602d2fe241073fa70",
+  "r/tea-shelf.png": "03223516619a7cae000d77bfde51d47df39335bb290dee9cf2155d8993e678cc",
+  "r/tea.jpg": "eddd1f7f0dfac7aafcd04492dcb01344cdefffd536564e74cfadce24f63fb599",
+  "r/train-out.png": "8255272eece98d786352f2ea1c869837266a31bbb41a439deb4378c5e5a8a41b",
+  "r/train-seat.png": "abe0caec1610c2cb56e1bf822779150eae64d18d4e003f8bc554bc33790b0f1e",
+  "r/train-shelf.png": "4e352171502404816e6a68713981d2f103561168b511d28a0416e7b098b6a81c",
+  "r/train-window.png": "11ab39c19574f24f3814dc061b42da04c8c085db9575621b28851df57d035745",
+  "r/train.jpg": "fc4a9e71dfac654da3772482347495d163ac5798a29ad917ad8c9affa567bc7e",
+  "r/tree.jpg": "9a90a25dfc9ca1edd60a111f86ff9fc2d7c00a9ea8999bc6a6310af0c8dcafb5",
+  "reader.js": "830e995dd930a121c9068d3796651b85e5ad778c51148f3356bc7c95cddca82b",
+  "room.js": "a79dd70600ecdf64bed47aa18708603b0f17e0f7f367762a137b8ceb20fc7193",
+  "room.json": "83e6a159db8761867b1b787eb6c73ac02b912792faa567b0aa00ce99e755c226",
+  "room.png": "1522233d1b841a49dd60b1b47109405a83417a73a9f0f16fbb732fa661027a80",
+  "say.js": "a6577314d100602b9eff1cfbcbb59aa5aa4de7dccb851f3712bf7618ab3c12d8",
+  "saying.js": "0aa88e1ccd2902ad01899d0787152373b0da5a979e52bb27f434a5c904e59935",
+  "scribe.js": "a3a18af3113cf6c66aa7333272affd73251f7606039a07f30ce70d31137e8a50",
+  "shelves.js": "3f109c7b34db9c4c79d07f5895b1801b16801e653e7b28521aea9008bc648cc2",
+  "sit.js": "1ba57eafb653dc04df81ca2b0cf7f96c7f6fcc65b2b938c10005e247a8867254",
+  "sound.js": "8673b82c35d160bf6fcb60f3656b503075bd76a023920870e17b87cfbc2b53c6",
+  "spines.js": "2220bce4b47501c0a71dcc1033643499227349c4929fd0acb33e0adaf1e6dd3e",
+  "style.css": "2d606056737d2ffe402b9d2d1f043885e134df715e2b6b44a523ec4bd4e7020a",
+  "tao.js": "f23ecaa15afc8f0481d25fa95f53daa3a03c191da8d99217a62f365802123f0c",
+  "tape.js": "480c9301b270ca972ad87cbcf17c8a411451b62ea2d8ea1307a4f13b9d915c2d",
+  "tapes.json": "93fb5cea92a06a778a851b8cc7804b3e9cb8c83a797daf4c40fdf32d1eed2f69",
+  "tex/ArmChair_01.webp": "65686799bdbb443e76d3575e81141247fa14cdf2317b377d133a71c9ded39761",
+  "tex/Armchair_01_arm_1k.webp": "5ad0ecc4b3b3007140bd907c666f31ad19f5815b2b7e99252e39abe78cfcd396",
+  "tex/Armchair_01_nor_gl_1k.webp": "df03ec1a24540c8402a1b4bd09bf89aaca57fcf6d07c26dd85abd8627f06b00b",
+  "tex/Chandelier_02_arm_1k.webp": "559f8ceb28f8cb2b659729e087d127d462dfa8feb587b022337730cf2f126c14",
+  "tex/Chandelier_02_diff_1k.webp": "29ea0a25519bad1a65d528e7b0577065111e2fcbb30638f63b13ee9581cdbc64",
+  "tex/Chandelier_02_nor_gl_1k.webp": "c4e2ef86dc16ce99f60951bf55bf3a27ca86e5e468752a6cd8c2fd1deea8aeb1",
+  "tex/ClassicConsole_01_arm_1k.webp": "d9e61d637f7dbb5b4d26f33e895f4b9fe78c72c45d162a3f009f49220a36259f",
+  "tex/ClassicConsole_01_diff_1k.webp": "10e92dadf32f497a8d45c48576bcc796415ed7fd2b85e3b26fd2c446345f2ada",
+  "tex/ClassicConsole_01_nor_gl_1k.webp": "18e9a59b2502ffa58cb33d79ef2ef387b40680221e813be5f8e7103138345c40",
+  "tex/Ottoman_01_arm_1k.webp": "26e5db66572b573af646ed9c9433ddcfc15f4e65d1b606754b7d9533a4fc8ecb",
+  "tex/Ottoman_01_diff_1k.webp": "4710edb7e9c2b4d84b3013b8c296b92ee7f033f5ac32ce21e421b61588cee210",
+  "tex/Ottoman_01_nor_gl_1k.webp": "ede349d7815ee03935cdfef039ab59da6847e870f5d4d66c9641ee0c9d04f569",
+  "tex/Sofa_01.webp": "5c0909ae7d23442c260486a7ef7fbaf9a47e0c2977e7d1ddb2f72b319ef32542",
+  "tex/Sofa_01_arm_1k.webp": "edeadb172114d7594d84462a8a73c3a3deb21aec5961de83996bfe5de1877276",
+  "tex/Sofa_01_nor_gl_1k.webp": "a72de29fea6ddad2c4626492d04e7c01574247eca1dcdb9b450995043f52400e",
+  "tex/antique_ceramic_vase_01_arm_1k.webp": "4f00adee9ca345ce9a4a0ff2aa06f06d459c1458222b87b857a5f570e835a0ca",
+  "tex/antique_ceramic_vase_01_diff_1k.webp": "319b70428ce6b64a8583aa8283bb65a7255d325ad4ab0b08a43e72aefe3ffe07",
+  "tex/antique_ceramic_vase_01_nor_gl_1k.webp": "2ff8836ea3f26db01c27b5466dd603cd8b6f0af71e5e6def0913e9b76044497f",
+  "tex/brass_candleholders_02_arm_1k.webp": "2acde228a66c6d7f8fa282a61bb6c1f04e3dea161916f892ba1ebab0e790794e",
+  "tex/brass_candleholders_02_diff_1k.webp": "668d4679982beec7847a34bc11eabf072b0572d2e2621e9fd577fec7dde57c94",
+  "tex/brass_candleholders_02_nor_gl_1k.webp": "f67cd7f76934e727413297d9eab183823b41ed5255894c564aab5c0a6a2ecaf1",
+  "tex/brass_candleholders_candles_arm_1k.webp": "4b61aa9b3c5dc1fc7d6b58b697a63afd5c1f26d73ac22e4d9038365ff00875a5",
+  "tex/brass_candleholders_candles_diff_1k.webp": "7e75352e3c2bb70b00427033e0aedecb3cf0e51d79ed136037402ed621b055fa",
+  "tex/brass_candleholders_candles_nor_gl_1k.webp": "70773f279e99e9652d80fcc252bc03d6a994d050a46dc3d62956e2545ec84189",
+  "tex/brass_vase_01_arm_1k.webp": "0cfe1a575fe8b48181e4cf3a04aba4362ada9fd04c79eff4c02b2f59d58b9704",
+  "tex/brass_vase_01_diff_1k.webp": "0ccd76f2a05fab04abd483bf39276810fbd0b3b95557389ea02f5d52a510ac31",
+  "tex/brass_vase_01_nor_gl_1k.webp": "bd60fc20a4a75fded72179ca9b3db116ae68b07b6cb6d4f0bef130be6ea83c00",
+  "tex/brick.webp": "91a2de54180220c78c547d3afff96cec58afba00b8e34c8d1b0a8983e1db17c9",
+  "tex/brick_n.webp": "90a93afc06c123879885f0bb30a293a1d36af446d3e614aae2a2476b37870aa6",
+  "tex/covers.webp": "c2dfa8307635ebbcd3b48b15f203092436cc94b777a8d04b977f5cfb6a36890f",
+  "tex/fancy_picture_frame_01_diff_1k.webp": "4d79f83aa79792449d8aa142fc9f0d16eb0249b343398650a2ac81bf53432863",
+  "tex/fancy_picture_frame_01_nor_gl_1k.webp": "d21df734e11725ff39836ee0feaf61fb6b39f720440e90c8108946f1bb44c86c",
+  "tex/fancy_picture_frame_01_rough_1k.webp": "1e114e1f6427e23f888b98a8dd762801321a4c20026693cc2954ce1d7d88e419",
+  "tex/fancy_picture_frame_02_diff_1k.webp": "822e5bb8b8f02568173e09c09c4319ef26ff50ec900ba8bcfbde6e81063ee906",
+  "tex/fancy_picture_frame_02_nor_gl_1k.webp": "332a51e17d6d58ef4c66ae67456b0717a34ae0055bbe1bc2e125eda35a9f2236",
+  "tex/fancy_picture_frame_02_rough_1k.webp": "dc3929c8f76db047970fb542b837743605c99688bb12c9c3a9cae3a30d17fc2a",
+  "tex/floor.webp": "f82420411a6d03c64d72d3311f0e716ecb954d7f83434fad59b17045f5c994c2",
+  "tex/floor_n.webp": "20f80022f7cde043f8a59ebdb964e30617abe9e12305befc8e86104cc18e94bd",
+  "tex/green.webp": "94e271c6fc6aae2b8547d8f3ab1a33f660c5ce7f8ca46da3ec649c9b1fe343e1",
+  "tex/green_n.webp": "8e7f3e20933ff5e1ba8a8ff07022004b19f1ed65969d90a08b779b8b36b43253",
+  "tex/horse_statue_01_arm_1k.webp": "edc322faa0745ff95a318241fe92e8304f71aa2ba9ed18e10cb241cd754aa1d7",
+  "tex/horse_statue_01_diff_1k.webp": "260eb9d4153e126462935c28edd8211b760c4634fab2771b2d5f68d661b155ad",
+  "tex/horse_statue_01_nor_gl_1k.webp": "3afaaa1ddf01131da858b453c6dc568f65bd46a0523fffeb0c15b323819810fe",
+  "tex/leather.webp": "d2d549c1bde2f5ba4bba02611fe5024c298dbd1951531eb75b02ad08fe803a80",
+  "tex/mahog.webp": "13b267458c2016e89570e6ce1e14a41f3353f3efb090435d87005e2cff56db45",
+  "tex/mantel_clock_01_arm_1k.webp": "a9e956aa8e693a67bcf98c6feb481ba432d681a21d3d9e92a8c8d5c18b8ab255",
+  "tex/mantel_clock_01_diff_1k.webp": "ea502cb02fdcb9be5a7e8549c0b4916db088db1831bbf6b01ee84fc31a9606fe",
+  "tex/mantel_clock_01_nor_gl_1k.webp": "3eb5d44bf99a71610532bd371e5471f12f309bd6f16a1b2cbd1cb2cb77955cc5",
+  "tex/marble.webp": "39279686bf9eea23719ab98c909d56808b9a471324ccd347ed5c30c284f0049f",
+  "tex/marble_bust_01_diff_1k.webp": "f274583baceddaef2c51968454c33315be58d28f10e1394a9556470d158ed9de",
+  "tex/marble_bust_01_nor_gl_1k.webp": "00fd6ef7e850d81d9e9f9292545edf2322f79f49202be6b51c54e84eedd492c7",
+  "tex/marble_bust_01_rough_1k.webp": "b127440cab33c3a73cef8b1bf1854ac6606c5b4e7a9a928b255fd7fffaf34b5e",
+  "tex/ornate_mirror_01_arm_1k.webp": "8e376f6606fc887bae0441891f1e0324d82bd872ec674b3d34bab238bc94f566",
+  "tex/ornate_mirror_01_diff_1k.webp": "0fdb37d0ea0253b2e8d65a463b073df6823197b6bfefa5b027464169cf192b0b",
+  "tex/ornate_mirror_01_nor_gl_1k.webp": "926f070699e4567235f6ea9cc232b57d9b0fbcabc679b1b3404ec6a857ad6f5e",
+  "tex/out.webp": "f098cfa5b80443054e30cf565dcc95af06cc1a60f11b38b34f13077e2ab26806",
+  "tex/pa.webp": "4e47cf3984354c50ffa1d63f5ace62b0d36c5e1ed65c611f4880d02d2d586599",
+  "tex/pb.webp": "7fcb8dfd73e1f44c1ffba7fc4f4d9ad3f0820d5861ae0720cf04fbc82a70ef59",
+  "tex/planter_pot_clay_arm_1k.webp": "9dbc4276c318679b20055ea9a78f3724b318a6dd72f3718ea0d82d7b63593785",
+  "tex/planter_pot_clay_diff_1k.webp": "ce9cdb911bf5a3872f0310a3bb30c785b9513fb1a70abeb3761b6ef75b5df31d",
+  "tex/planter_pot_clay_nor_gl_1k.webp": "9a8dbdcef31a7f0a745daff7839920caee037bdfd20898e3f37fc6eb4e0d542a",
+  "tex/plaster.webp": "45ced2270a345c3f603f8cf9938fe8b040496921a872cb9429221b203b8f7e53",
+  "tex/plaster_n.webp": "b24bfa920b5c3440c2600acbd1e51fd942256ce5b28a71caebc38a162bc037f2",
+  "tex/round_wooden_table_01_arm_1k.webp": "125f359aeab189c4e72606094a08a224c04c07c18c3c6b40ec1842fcf5540da8",
+  "tex/round_wooden_table_01_diff_1k.webp": "6e2984864eedea1558c1e3d458bab9688cbb8b0a323ad1ca826e1627b763bf84",
+  "tex/round_wooden_table_01_nor_gl_1k.webp": "220b320685ccc25da082875d983c57fd6ade9c207c40fb800c266e4f0ed6e36a",
+  "tex/rug.webp": "8c7beda446f4064b34d25cf9b86dd5811714036cff3b93f6213a4f86d3aca813",
+  "tex/spines.webp": "07fc1e9bce98f11749fa9b8ab1fcb1a634dc3869ce0b22561b8b564eafbca30f",
+  "tex/tea_set_01_arm_1k.webp": "894c88cee18bc7e72c961f9d852b917f785b0e70139c4dfbbec0d4a1e10b1a1e",
+  "tex/tea_set_01_diff_1k.webp": "e800f823bc03c0e970c50ab219c8458c6330725ea49b3794574f341181e95ad3",
+  "tex/tea_set_01_nor_gl_1k.webp": "87c259d3950d155b5adc997e542e3fd191fe4c6cce663d9a093ba88ba2daff35",
+  "tex/velvet.webp": "53e82086a017b2328dbdb67036a1eb7c14a517c923a4482bf794cc8e0c3af7be",
+  "tex/velvet_n.webp": "f9d68fc38a6b99221e7e6e95d2165349f1a2b56991c9d4fbe63ba24e03636b7b",
+  "tex/vintage_grandfather_clock_01_arm_1k.webp": "b60de46a1b1296d076d6c80063815461e4d4c56f99757f628239c13c7b58fc57",
+  "tex/vintage_grandfather_clock_01_diff_1k.webp": "b7927203f3b9bd4a69982aa0701fe0a277ea16564170c82f62fbd4dd988028e4",
+  "tex/vintage_grandfather_clock_01_nor_gl_1k.webp": "fe4373b42bd958a4ae8cbc519b76d84482249da53ba1a6fa108957239b38727e",
+  "tex/walnut.webp": "25514528193e52b644a16327e801dd0cbff7b12f0951439a66de8dbea9db78b9",
+  "tex/walnut_n.webp": "ae30048d755c35804306f51073361c1765760a25e33395c0cb06aedbe3cc73b3",
+  "three.LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+  "three.core.js": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+  "three.module.js": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
+  "tight.js": "83d99f6f896ec9ddbc6931e85f4a344ceeb0beacb88293fd76e55b042ddcca08",
+  "trace.js": "fd8ee8cc3ea99f3897a0eeca8a97b6f3894b6ea354fa435e6b8e81f75365a63f",
+  "voice-keep.js": "83efa35ff997cae318585ac0f5a70e15b13ff7b04501d02d690b656851512404",
+  "voice/LICENSES.txt": "e78f62c7a97e75ef14b411d88562c5bb317bde303a954c42913a77afd7ca6051",
+  "voice/c0.png": "e56ac35572c4761a7961a9f9a93c3d7e5a9da3e76fcdbfdf2db7afab10013d9b",
+  "voice/d0.png": "9eabea60d97aafb3d8ff949c80797cd9768fb21051d98152872e9c5c510319e1",
+  "voice/e0.png": "b60d27b5af69f692100142a9f79e89bc2c0e35d60f0ef6100c81998ded02af11",
+  "voice/k0.png": "463769220a08c44e94bf47eee291d9e45b74001828500a91c9876f5d488cf4dd",
+  "voice/k1.png": "f6f5d966f3b0ef18e2797ac116848552aa613cd6936d40f2a5a4a12097101509",
+  "voice/ort.js": "0cf9a2dd3051f16b7ffbb33197ceefa75d56c1054e3834660ca685dd6dd75cec",
+  "voice/s0.png": "3c04941cbc61f1854c4d0ddcd27329b5a0df0099e8c1329d72d96f92e223aa9b",
+  "voice/set-en.json": "01cf1c8ba7bb694eae481005dcb7d570257354f0192dce6b7d168c996342865e",
+  "voice/set-vi.json": "29507e5ef88b28f7169d80be566a0eca0dcac4f142a9356130b2f2fc0edcac4d",
+  "voice/t0.png": "2cffc5b09c10c8151cca44802d4f0225eeb90df910d07d97fbd6009b7280ac6d",
+  "voice/v0.png": "455d394811dafe45dbd81f3e117a2524dc73f27c60e3b6e785896f5d3f63f915",
+  "voice/v1.png": "18a2b2beb7ed48d30dd2f2ddb319895f6b2337153ea10cff0d6663d1a26dea2b",
+  "voice/w0.png": "d0373ac8e13e6dbd72e701625c2dfa1a2e915ec28c06c75dfae2efa60e0a701b",
+  "voice/x0.png": "fee4c315b7d6e1411f9368e5f78e8b1f6eb159c10672c269bd3d960f22b867d4",
+  "voice/y0.png": "6644bf4ebea033634e649659457674670364f7c12676cc1fef899dcf0f3f057c",
+  "voicebox.js": "0ef41448bb2ebd98c0e3f9d5700df1da1c4faf52f31c3dee53651f228d6c3075",
+  "words.js": "3105ae7a0ba80195590aba12305b98158a09ce1ee865637842f17afc13b7e68f"
+ }
+}

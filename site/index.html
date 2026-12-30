@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Hortus Librorum</title>
+<meta name="claude:search" content="Hortus Librorum, khu vườn của những cuốn sách: thư viện 3D cổ điển, sách xếp theo chủ đề trên các tủ. Lấy sách bìa da dập vàng, đọc nguyên văn hoặc nghe, tô bút, ghi chú bên câu, thêm file sách của riêng bạn. Mỗi trang đã đọc làm cây của cuốn ấy lớn thêm. Có nhiều phòng đọc theo chủ đề và mục lục sách tinh tuyển.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="artifact-thumbnail" href="logo/thumb.jpg">
+<link rel="icon" type="image/png" sizes="64x64" href="logo/icon-64.png"><link rel="icon" type="image/png" sizes="512x512" href="logo/icon-512.png"><link rel="apple-touch-icon" href="logo/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hortus Librorum"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0c0705">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="gate">
+<canvas id="gl" aria-label="Phòng đọc 3D: lò sưởi, kệ sách, ghế bành, cửa sổ tuyết. Kéo để nhìn quanh."></canvas>
+<div id="vig" aria-hidden="true"></div>
+
+<section id="door">
+  <picture id="front"><source media="(min-aspect-ratio:112/100)" srcset="ent/la.webp"><img src="ent/pa.webp" alt="Mặt tiền thư viện bằng đá trong khu vườn lúc chạng vạng, hai cánh cửa gỗ gụ khép giữa bốn cột, hồng leo và đèn lồng hai bên"></picture>
+  <h1>Hortus Librorum</h1>
+  <div id="sill">
+    <blockquote id="word" lang="en"><p></p><footer></footer></blockquote>
+    <p id="doorline" hidden></p>
+    <div id="load" role="progressbar" aria-label="Đang chuẩn bị phòng" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <div class="ways"><button id="enter" disabled><span>Bước vào</span></button></div>
+    <div class="row"><button id="flat" class="plain" hidden>Đọc sách ngay</button><button id="again" class="plain" hidden>Tải lại phòng</button></div>
+    <p id="why" hidden></p>
+  </div>
+</section>
+
+<button id="doorsb" class="round" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 6.500 9 4l6 2.500L20.500 4v13.500L15 20l-6-2.500L3.500 20zM9 4v13.500M15 6.500V20"/></svg><span>Bản đồ</span></button>
+<button id="jrb" class="round" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h11.500v17H6zM6 3.500a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2M9.500 8h5M9.500 11.500h5"/></svg><span>Nhật ký</span></button>
+<button id="lxb" class="round" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.500h12a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2zM5 17.500a2 2 0 0 1 2-2h12M9 12.300l3-7 3 7M10 10h4"/></svg><span>Từ điển</span></button>
+<button id="pickb" class="round" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 7.500 2.700c0 5.600-7.500 10.200-7.500 10.200zM12 7.600v12.900"/></svg><span>Gợi ý sách</span></button>
+<button id="findb" class="round" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 1 0 13 6.500 6.500 0 0 1 0-13zM15.300 15.300 21 21"/></svg><span>Tìm sách</span></button>
+<div id="spots" aria-label="Chỗ có thể đi tới"></div>
+<button id="actb" hidden></button>
+<div id="sky" hidden><p role="status"><b></b><span></span></p><button>Rời kính</button></div>
+<div id="seats" class="card" hidden role="menu" aria-label="Chọn chỗ trong phòng"></div>
+<div id="mine" class="card" hidden role="dialog" aria-label="Cây của cuốn sách"><b></b><span></span><div><button data-m="read">Mở cuốn này</button><button data-m="water">Tưới nước</button></div></div>
+<div id="veil" hidden><p></p><i></i><blockquote lang="en"><q></q><footer></footer></blockquote></div>
+<section id="rooms" hidden role="dialog" aria-label="Bản đồ dinh thự"><button id="roomsx" aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button><div id="roomsl"></div><footer><button id="roomsh"></button><p id="roomsc"></p></footer></section>
+<canvas id="xf" hidden aria-hidden="true"></canvas>
+<section id="sit" hidden aria-label="Bàn đọc"><header><b></b><p class="say" role="status"></p><div class="seats" role="group" aria-label="Chọn chỗ ngồi"></div></header><button id="sitx">Rời bàn</button><p id="sitn" hidden role="status"></p><article id="thiep" class="thiep" hidden></article><button id="thiepk" class="gold" hidden>Cất vào hộp thư</button></section>
+<section id="hop" hidden role="dialog" aria-label="Hộp thư"><header><h2>Hộp thư</h2><button id="hopx" aria-label="Đóng hộp thư"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></header><div id="hopl"></div></section>
+<nav id="hud" aria-label="Đi trong phòng"><button id="outb" hidden>Rời kệ sách</button>
+  <button id="gospot" aria-haspopup="menu">Chỗ ngồi</button><button id="goshelf">Kệ sách</button>
+</nav>
+<div id="rack" hidden><p id="rackt"><b></b><span></span></p><button id="rackp" aria-label="Tủ bên trái"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6 8.500 12l6 6"/></svg></button><button id="all">Tìm sách</button><button id="rackn" aria-label="Tủ bên phải"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 6 6 6-6 6"/></svg></button></div>
+<button id="menub" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Thư viện</span></button><button id="fullb" class="round" aria-label="Toàn màn hình" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="b" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button><button id="sndb" class="round" aria-expanded="false" aria-controls="snd" aria-label="Âm thanh trong phòng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.400l4.600 4v-13l-4.600 4z"/><path class="w" d="M15.200 9a4.200 4.200 0 0 1 0 6M17.800 6.500a7.800 7.800 0 0 1 0 11"/></svg></button>
+<section id="snd" class="card" hidden aria-label="Âm thanh trong phòng">
+  <div id="sndl"></div>
+</section>
+
+<section id="book" class="card" hidden aria-live="polite">
+  <p class="no"></p><span class="stars" role="img"></span><h2></h2><p class="by"></p><p class="about"></p>
+  <div class="row"><button class="gold" id="open">Mở sách</button><button class="plain" id="hear">Nghe sách</button><button class="plain" id="jrk">Nhật ký</button><button class="plain" id="add">Thêm file của bạn</button><a class="plain" id="ext" target="_blank" rel="noopener" hidden></a><button class="plain" id="back">Cất lại kệ</button></div>
+  <p class="st"></p>
+</section>
+
+<section id="plant" class="card" hidden>
+  <h2 id="ptitle">Cây của bạn</h2><p class="about" id="pinfo"></p>
+  <label>Xem trước cây lớn đến cuối sách<input type="range" id="peek" min="0" max="100" value="0"></label>
+</section>
+<section id="disc" class="card" hidden aria-label="Máy hát đĩa than">
+  <h2>Máy hát đĩa than</h2><p id="discs" role="status"></p>
+  <div id="discl"></div>
+  <div class="row"><button id="discgo" class="gold">Đặt kim</button><button id="discn" class="plain">Đĩa kế tiếp</button></div>
+</section>
+<p id="hint" role="status"></p>
+
+<section id="reader" hidden aria-label="Trang đọc">
+  <header><button id="close" aria-haspopup="dialog" aria-expanded="false" aria-controls="fold">Gấp sách</button><span id="lang" role="group" aria-label="Ngôn ngữ của sách" hidden><button data-lang="vi">Tiếng Việt</button><button data-lang="en">Tiếng Anh</button><button data-lang="zh" lang="zh-Hant">原文</button></span><span class="sizes"><button data-fs="-1" aria-label="Chữ nhỏ hơn"><small>A</small></button><button data-fs="1" aria-label="Chữ to hơn">A</button></span><button id="penb" aria-pressed="false" aria-controls="tray"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.500 4.500 5 5-8.500 8.500H6v-5zM12 7l5 5M4 21h16"/></svg>Bút</button><button id="aa" aria-expanded="false" aria-controls="aap" aria-label="Cỡ chữ, màu giấy, tiếng phòng">Tuỳ chỉnh</button><button id="lxr" aria-label="Từ điển của tôi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.500h12a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2zM5 17.500a2 2 0 0 1 2-2h12M9 12.300l3-7 3 7M10 10h4"/></svg><span>Từ điển</span></button><button id="jrr" aria-label="Nhật ký của cuốn này"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h11.500v17H6zM6 3.500a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2M9.500 8h5M9.500 11.500h5"/></svg><span>Nhật ký</span></button></header>
+  <div id="stage"><div class="hull" aria-hidden="true"><i class="board"></i><i class="block l"></i><i class="block r"></i><i class="ribbon"></i></div><button id="restb" hidden></button><p id="gan" aria-live="off"></p><div class="leaf" id="under"><div class="clip"><div class="flow"></div></div></div><div class="leaf" id="over"><div class="clip"><div class="flow"></div></div></div></div>
+  <footer>
+    <button id="prev" aria-label="Trang trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6 8.500 12l6 6"/></svg></button>
+    <span class="duo"><button id="listen"><i class="bars" aria-hidden="true"><b></b><b></b><b></b></i><span>Nghe</span></button><button id="voiceb" aria-expanded="false" aria-controls="voices" aria-label="Đổi giọng, tốc độ đọc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 14 5-5 5 5"/></svg></button></span>
+    <button id="pos" aria-label="Mục lục của sách"></button>
+    <span id="ring" role="img"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle id="arc" cx="18" cy="18" r="15" pathLength="100"/><path d="M18 26v-9M18 19c-5 0-6-3-6-6 4 0 6 2 6 6zM18 17c0-4 2-6 6-6 0 4-2 6-6 6z"/></svg></span>
+    <button id="next" aria-label="Trang sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 6 6 6-6 6"/></svg></button>
+  </footer>
+  <canvas id="leaf" aria-hidden="true"></canvas>
+  <div id="zoom" hidden role="dialog" aria-label="Trang phóng to, chạm để đóng"></div>
+  <div id="chip" hidden><span class="pots" role="group" aria-label="Tô câu này"><button data-ink="y" aria-label="Ý chính"><i></i></button><button data-ink="b" aria-label="Câu đẹp"><i></i></button><button data-ink="r" aria-label="Cãi lại"><i></i></button><button data-ink="g" aria-label="Áp dụng"><i></i></button></span><button id="chipnote">Ghi chú</button><button id="chipwhy">Giảng câu này</button><button id="chipread">Đọc từ đây</button></div>
+  <button id="goback" hidden>Về chỗ đang đọc</button>
+  <div id="wet" aria-hidden="true"></div>
+  <section id="dict" hidden role="dialog" aria-label="Tra từ" aria-live="polite"></section>
+  <div id="tray" role="group" aria-label="Màu mực" hidden><button data-pen="y"><i></i>Ý chính</button><button data-pen="b"><i></i>Câu đẹp</button><button data-pen="r"><i></i>Cãi lại</button><button data-pen="g"><i></i>Áp dụng</button><button data-pen="x"><i></i>Tẩy</button></div>
+  <section id="jot" class="card" hidden aria-label="Bên lề trang sách"><button id="jotx" aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button><blockquote id="jotq"></blockquote><textarea id="jott" rows="3" placeholder="Bạn nghĩ gì ở câu này" aria-label="Ghi chú"></textarea><p id="joto" aria-live="polite"></p><p id="jots" role="status"></p><button class="gold" id="jotk">Giữ làm ghi chú</button></section>
+  <section id="fold" class="card in" hidden role="dialog" aria-label="Gấp sách và cất ở đâu"><p>Trang đang đọc đã được đánh dấu</p><button data-put="shelf"><b>Cất lên kệ</b><small></small></button><button data-put="table"><b></b><small></small></button></section>
+  <section id="aap" class="card in" hidden aria-label="Kiểu trang">
+    <label class="fz"><span>Cỡ chữ <b id="fzv"></b></span><input type="range" id="fz" min="14" max="36" step="1"></label>
+    <div class="seg" role="group" aria-label="Màu giấy"><button data-paper="nga">Giấy ngà</button><button data-paper="nau">Giấy nâu</button><button data-paper="dem">Giấy đêm</button></div>
+    <div class="seg" id="rmk" role="group" aria-label="Lời bình của dịch giả"><button data-rmk="1">Hiện chú giải</button><button data-rmk="0">Ẩn chú giải</button></div>
+    <label class="fz"><span>Tiếng phòng khi đọc</span><input type="range" id="amb" min="0" max="100"></label>
+    <p>Hẹn phiên đọc</p>
+    <div class="seg" role="group" aria-label="Hẹn phiên đọc"><button data-sit="0">Không</button><button data-sit="15">15 phút</button><button data-sit="25">25 phút</button><button data-sit="45">45 phút</button></div>
+  </section>
+  <section id="voices" class="card in" hidden aria-label="Chọn giọng đọc"><p>Tốc độ</p><div class="seg" role="group" aria-label="Tốc độ đọc"><button data-rate="0.85">Chậm</button><button data-rate="1">Vừa</button><button data-rate="1.15">Nhanh</button><button data-rate="1.35">Rất nhanh</button></div><p>Hẹn giờ nghỉ</p><div class="seg" role="group" aria-label="Hẹn giờ cho giọng đọc nghỉ"><button data-nod="0">Không</button><button data-nod="15">15 phút</button><button data-nod="30">30 phút</button><button data-nod="60">1 giờ</button><button data-nod="c">Hết chương</button></div><div id="vlist"></div></section>
+  <section id="toc" class="card in" hidden aria-label="Mục lục của sách"><h2 id="toct"></h2><input id="tocq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Tìm chữ trong sách" aria-label="Tìm chữ trong sách"><div id="tocl"></div><div id="tocf" hidden role="status"></div></section>
+</section>
+
+<section id="find" hidden role="dialog" aria-label="Tìm sách trong thư viện"><header><label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 1 0 13 6.500 6.500 0 0 1 0-13zM15.300 15.300 21 21"/></svg><input id="findq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Tên sách, tác giả hoặc chủ đề" aria-label="Tìm theo tên sách, tác giả hoặc chủ đề"></label><button id="findx" aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></header><div id="findb2"><p id="findn" role="status"></p><div id="findl"></div></div></section>
+<section id="cat" hidden aria-label="Mục lục tinh tuyển">
+  <header><h2>Mục lục tinh tuyển</h2><button id="ownb" class="gold">Thêm sách của bạn</button><button id="catx" aria-label="Đóng mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button>
+    <div class="tabs"><button data-tier="1">Tầng I</button><button data-tier="2">Tầng II</button><span></span><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="free" aria-pressed="false">Mở được ngay</button><button data-f="own" aria-pressed="false">Cần thêm file</button></div></header>
+  <div id="catb"></div>
+</section>
+<section id="jr" hidden role="dialog" aria-label="Nhật ký đọc"><header><button id="jrl"></button><button id="jrx" aria-label="Đóng nhật ký"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></header><div id="jrs"></div></section>
+<section id="own" hidden aria-label="Thêm sách của bạn"><header><h2>Thêm sách của bạn</h2><button id="ownx" aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></header><p>Chọn nhiều file EPUB, PDF hoặc TXT cùng lúc. Mỗi cuốn tự về đúng chỗ của nó trên kệ. File chỉ nằm trên máy này.</p><details id="ownbig" hidden><summary></summary><p>Trong cửa sổ chọn file, bạn mở mục Drive nếu máy có ứng dụng Google Drive, rồi đánh dấu các file cần lấy. Nếu không thấy mục Drive, bạn chạm tên sách dưới đây để tải về trước.</p><ul></ul></details><button class="gold" id="ownp">Chọn file</button><input type="file" id="ownf" multiple hidden accept=".epub,.pdf,.txt,application/epub+zip,application/pdf,text/plain"><div id="ownl" aria-live="polite"></div></section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
